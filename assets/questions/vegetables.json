@@ -1,0 +1,222 @@
+[
+    {
+        "id": "VEG-001",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Which vegetable is ORANGE and long?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Carrot",
+                "image": "carrot.png"
+            },
+            {
+                "text": "Potato",
+                "image": "potato.png"
+            },
+            {
+                "text": "Onion",
+                "image": "onion.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "VEG-002",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Which vegetable is round and BROWN?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Tomato",
+                "image": "tomato.png"
+            },
+            {
+                "text": "Potato",
+                "image": "potato.png"
+            },
+            {
+                "text": "Carrot",
+                "image": "carrot.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "VEG-003",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Which vegetable is RED and round?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Onion",
+                "image": "onion.png"
+            },
+            {
+                "text": "Carrot",
+                "image": "carrot.png"
+            },
+            {
+                "text": "Tomato",
+                "image": "tomato.png"
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "VEG-004",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Which vegetable makes you CRY when you cut it?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Onion",
+                "image": "onion.png"
+            },
+            {
+                "text": "Potato",
+                "image": "potato.png"
+            },
+            {
+                "text": "Carrot",
+                "image": "carrot.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "VEG-005",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Rabbits love to eat which vegetable?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Onion",
+                "image": "onion.png"
+            },
+            {
+                "text": "Tomato",
+                "image": "tomato.png"
+            },
+            {
+                "text": "Carrot",
+                "image": "carrot.png"
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "VEG-006",
+        "category": "vegetables",
+        "difficulty": "medium",
+        "question_text": "Which vegetable is GREEN and leafy?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Spinach",
+                "image": "spinach.png"
+            },
+            {
+                "text": "Potato",
+                "image": "potato.png"
+            },
+            {
+                "text": "Onion",
+                "image": "onion.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "VEG-007",
+        "category": "vegetables",
+        "difficulty": "medium",
+        "question_text": "Which vegetable looks like a small tree?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Carrot",
+                "image": "carrot.png"
+            },
+            {
+                "text": "Broccoli",
+                "image": "broccoli.png"
+            },
+            {
+                "text": "Tomato",
+                "image": "tomato.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "VEG-008",
+        "category": "vegetables",
+        "difficulty": "medium",
+        "question_text": "Which vegetable has many layers inside?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Cabbage",
+                "image": "cabbage.png"
+            },
+            {
+                "text": "Carrot",
+                "image": "carrot.png"
+            },
+            {
+                "text": "Potato",
+                "image": "potato.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "VEG-009",
+        "category": "vegetables",
+        "difficulty": "hard",
+        "question_text": "Which vegetable is PURPLE and shiny?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Beetroot",
+                "image": "beetroot.png"
+            },
+            {
+                "text": "Brinjal",
+                "image": "brinjal.png"
+            },
+            {
+                "text": "Radish",
+                "image": "radish.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "VEG-010",
+        "category": "vegetables",
+        "difficulty": "hard",
+        "question_text": "Which vegetable grows UNDERGROUND and is dark red?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Brinjal",
+                "image": "brinjal.png"
+            },
+            {
+                "text": "Cabbage",
+                "image": "cabbage.png"
+            },
+            {
+                "text": "Beetroot",
+                "image": "beetroot.png"
+            }
+        ],
+        "correct_option": 2
+    }
+]

@@ -1,0 +1,222 @@
+[
+    {
+        "id": "FRU-001",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Which fruit is RED and round?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Apple",
+                "image": "apple.png"
+            },
+            {
+                "text": "Banana",
+                "image": "banana.png"
+            },
+            {
+                "text": "Orange",
+                "image": "orange.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "FRU-002",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Which fruit is YELLOW and curved?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Mango",
+                "image": "mango.png"
+            },
+            {
+                "text": "Banana",
+                "image": "banana.png"
+            },
+            {
+                "text": "Apple",
+                "image": "apple.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "FRU-003",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Which fruit is ORANGE and round?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Apple",
+                "image": "apple.png"
+            },
+            {
+                "text": "Grapes",
+                "image": "grapes.png"
+            },
+            {
+                "text": "Orange",
+                "image": "orange.png"
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "FRU-004",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Which is the 'King of Fruits'?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Mango",
+                "image": "mango.png"
+            },
+            {
+                "text": "Banana",
+                "image": "banana.png"
+            },
+            {
+                "text": "Orange",
+                "image": "orange.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "FRU-005",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Which fruit do we peel before eating?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Apple",
+                "image": "apple.png"
+            },
+            {
+                "text": "Banana",
+                "image": "banana.png"
+            },
+            {
+                "text": "Grapes",
+                "image": "grapes.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "FRU-006",
+        "category": "fruits",
+        "difficulty": "medium",
+        "question_text": "Which fruit is big, green outside, and RED inside?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Watermelon",
+                "image": "watermelon.png"
+            },
+            {
+                "text": "Apple",
+                "image": "apple.png"
+            },
+            {
+                "text": "Mango",
+                "image": "mango.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "FRU-007",
+        "category": "fruits",
+        "difficulty": "medium",
+        "question_text": "Which fruit grows in bunches?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Mango",
+                "image": "mango.png"
+            },
+            {
+                "text": "Grapes",
+                "image": "grapes.png"
+            },
+            {
+                "text": "Orange",
+                "image": "orange.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "FRU-008",
+        "category": "fruits",
+        "difficulty": "medium",
+        "question_text": "Which fruit has tiny seeds on the OUTSIDE?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Strawberry",
+                "image": "strawberry.png"
+            },
+            {
+                "text": "Apple",
+                "image": "apple.png"
+            },
+            {
+                "text": "Banana",
+                "image": "banana.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "FRU-009",
+        "category": "fruits",
+        "difficulty": "hard",
+        "question_text": "Which fruit is GREEN inside with tiny black seeds?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Pineapple",
+                "image": "pineapple.png"
+            },
+            {
+                "text": "Kiwi",
+                "image": "kiwi.png"
+            },
+            {
+                "text": "Mango",
+                "image": "mango.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "FRU-010",
+        "category": "fruits",
+        "difficulty": "hard",
+        "question_text": "Which fruit has a spiky, rough skin?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Pineapple",
+                "image": "pineapple.png"
+            },
+            {
+                "text": "Watermelon",
+                "image": "watermelon.png"
+            },
+            {
+                "text": "Pomegranate",
+                "image": "pomegranate.png"
+            }
+        ],
+        "correct_option": 0
+    }
+]

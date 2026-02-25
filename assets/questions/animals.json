@@ -1,0 +1,222 @@
+[
+    {
+        "id": "ANI-001",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Which animal says 'MOO'?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Dog",
+                "image": "dog.png"
+            },
+            {
+                "text": "Cow",
+                "image": "cow.png"
+            },
+            {
+                "text": "Cat",
+                "image": "cat.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "ANI-002",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Which animal says 'WOOF'?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Dog",
+                "image": "dog.png"
+            },
+            {
+                "text": "Hen",
+                "image": "hen.png"
+            },
+            {
+                "text": "Horse",
+                "image": "horse.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "ANI-003",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Which animal says 'MEOW'?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Cow",
+                "image": "cow.png"
+            },
+            {
+                "text": "Horse",
+                "image": "horse.png"
+            },
+            {
+                "text": "Cat",
+                "image": "cat.png"
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "ANI-004",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Which animal gives us EGGS?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Dog",
+                "image": "dog.png"
+            },
+            {
+                "text": "Hen",
+                "image": "hen.png"
+            },
+            {
+                "text": "Cow",
+                "image": "cow.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "ANI-005",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Which animal gives us MILK?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Cat",
+                "image": "cat.png"
+            },
+            {
+                "text": "Dog",
+                "image": "dog.png"
+            },
+            {
+                "text": "Cow",
+                "image": "cow.png"
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "ANI-006",
+        "category": "animals",
+        "difficulty": "medium",
+        "question_text": "Which animal has a TRUNK?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Lion",
+                "image": "lion.png"
+            },
+            {
+                "text": "Elephant",
+                "image": "elephant.png"
+            },
+            {
+                "text": "Tiger",
+                "image": "tiger.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "ANI-007",
+        "category": "animals",
+        "difficulty": "medium",
+        "question_text": "Which animal is the 'King of the Jungle'?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Lion",
+                "image": "lion.png"
+            },
+            {
+                "text": "Monkey",
+                "image": "monkey.png"
+            },
+            {
+                "text": "Elephant",
+                "image": "elephant.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "ANI-008",
+        "category": "animals",
+        "difficulty": "medium",
+        "question_text": "Which animal has STRIPES?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Elephant",
+                "image": "elephant.png"
+            },
+            {
+                "text": "Tiger",
+                "image": "tiger.png"
+            },
+            {
+                "text": "Lion",
+                "image": "lion.png"
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "ANI-009",
+        "category": "animals",
+        "difficulty": "hard",
+        "question_text": "Which animal lives in WATER?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Fish",
+                "image": "fish.png"
+            },
+            {
+                "text": "Monkey",
+                "image": "monkey.png"
+            },
+            {
+                "text": "Horse",
+                "image": "horse.png"
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "ANI-010",
+        "category": "animals",
+        "difficulty": "hard",
+        "question_text": "Which animal has a SHELL?",
+        "question_image": null,
+        "options": [
+            {
+                "text": "Dolphin",
+                "image": "dolphin.png"
+            },
+            {
+                "text": "Turtle",
+                "image": "turtle.png"
+            },
+            {
+                "text": "Whale",
+                "image": "whale.png"
+            }
+        ],
+        "correct_option": 1
+    }
+]
