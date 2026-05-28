@@ -1,0 +1,11 @@
+{
+  "session_id": "4204b04b-4e4b-4041-8ac1-2ac965b5116b",
+  "child_id": "test_child_adaptive_difficulty",
+  "module_name": "pose_matching",
+  "date": "2026-04-02T11:18:07.679069",
+  "duration_seconds": 120.0,
+  "score": 80,
+  "accuracy": 0.8,
+  "rounds_played": 10,
+  "module_extras": {}
+}

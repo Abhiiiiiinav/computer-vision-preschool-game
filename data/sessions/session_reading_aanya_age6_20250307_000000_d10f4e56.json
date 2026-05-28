@@ -1,0 +1,20 @@
+{
+  "session_id": "d10f4e56-af00-4dfb-9cb3-193045c8eedb",
+  "child_id": "aanya_age6",
+  "module_name": "reading",
+  "date": "2025-03-07T00:00:00",
+  "duration_seconds": 139.6,
+  "metrics": {
+    "score": 125,
+    "words_completed": 5,
+    "total_attempts": 5,
+    "mistakes": 0,
+    "accuracy": 100.0,
+    "duration_seconds": 139.6,
+    "categories_correct": [
+      "body",
+      "food",
+      "colours"
+    ]
+  }
+}

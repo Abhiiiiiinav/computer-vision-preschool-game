@@ -1,0 +1,11 @@
+{
+  "session_id": "b4926cd7-f937-44d2-a865-d161327eb6fe",
+  "child_id": "test_child_adaptive_difficulty",
+  "module_name": "reading",
+  "date": "2026-04-02T08:47:25.692868",
+  "duration_seconds": 120.0,
+  "score": 52,
+  "accuracy": 0.52,
+  "rounds_played": 10,
+  "module_extras": {}
+}

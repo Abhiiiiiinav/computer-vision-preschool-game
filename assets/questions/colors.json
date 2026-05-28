@@ -6,9 +6,33 @@
         "question_text": "Which one is RED?",
         "question_image": null,
         "options": [
-            {"text": "Red", "image": "red_circle.png", "color": [0, 0, 255]},
-            {"text": "Blue", "image": "blue_circle.png", "color": [255, 0, 0]},
-            {"text": "Yellow", "image": "yellow_circle.png", "color": [0, 255, 255]}
+            {
+                "text": "Red",
+                "image": "red_circle.png",
+                "color": [
+                    0,
+                    0,
+                    255
+                ]
+            },
+            {
+                "text": "Blue",
+                "image": "blue_circle.png",
+                "color": [
+                    255,
+                    0,
+                    0
+                ]
+            },
+            {
+                "text": "Yellow",
+                "image": "yellow_circle.png",
+                "color": [
+                    0,
+                    255,
+                    255
+                ]
+            }
         ],
         "correct_option": 0
     },
@@ -19,9 +43,33 @@
         "question_text": "Which one is BLUE?",
         "question_image": null,
         "options": [
-            {"text": "Green", "image": "green_circle.png", "color": [0, 128, 0]},
-            {"text": "Blue", "image": "blue_circle.png", "color": [255, 0, 0]},
-            {"text": "Red", "image": "red_circle.png", "color": [0, 0, 255]}
+            {
+                "text": "Green",
+                "image": "green_circle.png",
+                "color": [
+                    0,
+                    128,
+                    0
+                ]
+            },
+            {
+                "text": "Blue",
+                "image": "blue_circle.png",
+                "color": [
+                    255,
+                    0,
+                    0
+                ]
+            },
+            {
+                "text": "Red",
+                "image": "red_circle.png",
+                "color": [
+                    0,
+                    0,
+                    255
+                ]
+            }
         ],
         "correct_option": 1
     },
@@ -32,9 +80,33 @@
         "question_text": "Which one is YELLOW?",
         "question_image": null,
         "options": [
-            {"text": "Yellow", "image": "yellow_circle.png", "color": [0, 255, 255]},
-            {"text": "Purple", "image": "purple_circle.png", "color": [128, 0, 128]},
-            {"text": "Orange", "image": "orange_circle.png", "color": [0, 165, 255]}
+            {
+                "text": "Yellow",
+                "image": "yellow_circle.png",
+                "color": [
+                    0,
+                    255,
+                    255
+                ]
+            },
+            {
+                "text": "Purple",
+                "image": "purple_circle.png",
+                "color": [
+                    128,
+                    0,
+                    128
+                ]
+            },
+            {
+                "text": "Orange",
+                "image": "orange_circle.png",
+                "color": [
+                    0,
+                    165,
+                    255
+                ]
+            }
         ],
         "correct_option": 0
     },
@@ -45,9 +117,33 @@
         "question_text": "Which one is GREEN?",
         "question_image": null,
         "options": [
-            {"text": "Blue", "image": "blue_circle.png", "color": [255, 0, 0]},
-            {"text": "Yellow", "image": "yellow_circle.png", "color": [0, 255, 255]},
-            {"text": "Green", "image": "green_circle.png", "color": [0, 128, 0]}
+            {
+                "text": "Blue",
+                "image": "blue_circle.png",
+                "color": [
+                    255,
+                    0,
+                    0
+                ]
+            },
+            {
+                "text": "Yellow",
+                "image": "yellow_circle.png",
+                "color": [
+                    0,
+                    255,
+                    255
+                ]
+            },
+            {
+                "text": "Green",
+                "image": "green_circle.png",
+                "color": [
+                    0,
+                    128,
+                    0
+                ]
+            }
         ],
         "correct_option": 2
     },
@@ -58,9 +154,33 @@
         "question_text": "Which one is ORANGE?",
         "question_image": null,
         "options": [
-            {"text": "Orange", "image": "orange_circle.png", "color": [0, 165, 255]},
-            {"text": "Red", "image": "red_circle.png", "color": [0, 0, 255]},
-            {"text": "Pink", "image": "pink_circle.png", "color": [147, 20, 255]}
+            {
+                "text": "Orange",
+                "image": "orange_circle.png",
+                "color": [
+                    0,
+                    165,
+                    255
+                ]
+            },
+            {
+                "text": "Red",
+                "image": "red_circle.png",
+                "color": [
+                    0,
+                    0,
+                    255
+                ]
+            },
+            {
+                "text": "Pink",
+                "image": "pink_circle.png",
+                "color": [
+                    147,
+                    20,
+                    255
+                ]
+            }
         ],
         "correct_option": 0
     },
@@ -71,9 +191,33 @@
         "question_text": "Which one is PURPLE?",
         "question_image": null,
         "options": [
-            {"text": "Brown", "image": "brown_circle.png", "color": [42, 42, 165]},
-            {"text": "Purple", "image": "purple_circle.png", "color": [128, 0, 128]},
-            {"text": "Blue", "image": "blue_circle.png", "color": [255, 0, 0]}
+            {
+                "text": "Brown",
+                "image": "brown_circle.png",
+                "color": [
+                    42,
+                    42,
+                    165
+                ]
+            },
+            {
+                "text": "Purple",
+                "image": "purple_circle.png",
+                "color": [
+                    128,
+                    0,
+                    128
+                ]
+            },
+            {
+                "text": "Blue",
+                "image": "blue_circle.png",
+                "color": [
+                    255,
+                    0,
+                    0
+                ]
+            }
         ],
         "correct_option": 1
     },
@@ -84,9 +228,33 @@
         "question_text": "Which color is the SKY?",
         "question_image": null,
         "options": [
-            {"text": "Red", "image": "red_circle.png", "color": [0, 0, 255]},
-            {"text": "Green", "image": "green_circle.png", "color": [0, 128, 0]},
-            {"text": "Blue", "image": "blue_circle.png", "color": [255, 0, 0]}
+            {
+                "text": "Red",
+                "image": "red_circle.png",
+                "color": [
+                    0,
+                    0,
+                    255
+                ]
+            },
+            {
+                "text": "Green",
+                "image": "green_circle.png",
+                "color": [
+                    0,
+                    128,
+                    0
+                ]
+            },
+            {
+                "text": "Blue",
+                "image": "blue_circle.png",
+                "color": [
+                    255,
+                    0,
+                    0
+                ]
+            }
         ],
         "correct_option": 2
     },
@@ -97,9 +265,33 @@
         "question_text": "Which color is a BANANA?",
         "question_image": null,
         "options": [
-            {"text": "Yellow", "image": "yellow_circle.png", "color": [0, 255, 255]},
-            {"text": "Blue", "image": "blue_circle.png", "color": [255, 0, 0]},
-            {"text": "Green", "image": "green_circle.png", "color": [0, 128, 0]}
+            {
+                "text": "Yellow",
+                "image": "yellow_circle.png",
+                "color": [
+                    0,
+                    255,
+                    255
+                ]
+            },
+            {
+                "text": "Blue",
+                "image": "blue_circle.png",
+                "color": [
+                    255,
+                    0,
+                    0
+                ]
+            },
+            {
+                "text": "Green",
+                "image": "green_circle.png",
+                "color": [
+                    0,
+                    128,
+                    0
+                ]
+            }
         ],
         "correct_option": 0
     },
@@ -110,9 +302,33 @@
         "question_text": "What color do you get mixing RED + YELLOW?",
         "question_image": null,
         "options": [
-            {"text": "Purple", "image": "purple_circle.png", "color": [128, 0, 128]},
-            {"text": "Green", "image": "green_circle.png", "color": [0, 128, 0]},
-            {"text": "Orange", "image": "orange_circle.png", "color": [0, 165, 255]}
+            {
+                "text": "Purple",
+                "image": "purple_circle.png",
+                "color": [
+                    128,
+                    0,
+                    128
+                ]
+            },
+            {
+                "text": "Green",
+                "image": "green_circle.png",
+                "color": [
+                    0,
+                    128,
+                    0
+                ]
+            },
+            {
+                "text": "Orange",
+                "image": "orange_circle.png",
+                "color": [
+                    0,
+                    165,
+                    255
+                ]
+            }
         ],
         "correct_option": 2
     },
@@ -123,9 +339,33 @@
         "question_text": "What color do you get mixing RED + BLUE?",
         "question_image": null,
         "options": [
-            {"text": "Green", "image": "green_circle.png", "color": [0, 128, 0]},
-            {"text": "Purple", "image": "purple_circle.png", "color": [128, 0, 128]},
-            {"text": "Orange", "image": "orange_circle.png", "color": [0, 165, 255]}
+            {
+                "text": "Green",
+                "image": "green_circle.png",
+                "color": [
+                    0,
+                    128,
+                    0
+                ]
+            },
+            {
+                "text": "Purple",
+                "image": "purple_circle.png",
+                "color": [
+                    128,
+                    0,
+                    128
+                ]
+            },
+            {
+                "text": "Orange",
+                "image": "orange_circle.png",
+                "color": [
+                    0,
+                    165,
+                    255
+                ]
+            }
         ],
         "correct_option": 1
     }

@@ -1,0 +1,11 @@
+{
+  "session_id": "d2b37ef8-3e7e-4948-9da6-2cc0ff148b62",
+  "child_id": "test_child_adaptive_difficulty",
+  "module_name": "memory_game",
+  "date": "2026-04-02T11:18:07.587070",
+  "duration_seconds": 120.0,
+  "score": 72,
+  "accuracy": 0.72,
+  "rounds_played": 10,
+  "module_extras": {}
+}

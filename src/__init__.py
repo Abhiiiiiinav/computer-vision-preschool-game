@@ -1,2 +1,1 @@
-# Interactive Vision-Based Educational Game System
-# Source package
+"""Enhanced Ball Tracking System - Core modules."""

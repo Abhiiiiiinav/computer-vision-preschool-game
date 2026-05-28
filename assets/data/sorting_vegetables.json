@@ -1,0 +1,233 @@
+[
+    {
+        "id": "SORT-VEG-001",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Sort CARROT",
+        "options": [
+            {
+                "text": "Root Vegetables",
+                "color": [
+                    180,
+                    120,
+                    80
+                ]
+            },
+            {
+                "text": "Leafy Vegetables",
+                "color": [
+                    80,
+                    180,
+                    80
+                ]
+            },
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-VEG-002",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Sort POTATO",
+        "options": [
+            {
+                "text": "Root Vegetables",
+                "color": [
+                    180,
+                    120,
+                    80
+                ]
+            },
+            {
+                "text": "Leafy Vegetables",
+                "color": [
+                    80,
+                    180,
+                    80
+                ]
+            },
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-VEG-003",
+        "category": "vegetables",
+        "difficulty": "easy",
+        "question_text": "Sort ONION",
+        "options": [
+            {
+                "text": "Root Vegetables",
+                "color": [
+                    180,
+                    120,
+                    80
+                ]
+            },
+            {
+                "text": "Leafy Vegetables",
+                "color": [
+                    80,
+                    180,
+                    80
+                ]
+            },
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-VEG-006",
+        "category": "vegetables",
+        "difficulty": "medium",
+        "question_text": "Sort CABBAGE",
+        "options": [
+            {
+                "text": "Root Vegetables",
+                "color": [
+                    180,
+                    120,
+                    80
+                ]
+            },
+            {
+                "text": "Leafy Vegetables",
+                "color": [
+                    80,
+                    180,
+                    80
+                ]
+            },
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "SORT-VEG-007",
+        "category": "vegetables",
+        "difficulty": "medium",
+        "question_text": "Sort TOMATO",
+        "options": [
+            {
+                "text": "Root Vegetables",
+                "color": [
+                    180,
+                    120,
+                    80
+                ]
+            },
+            {
+                "text": "Leafy Vegetables",
+                "color": [
+                    80,
+                    180,
+                    80
+                ]
+            },
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "SORT-VEG-008",
+        "category": "vegetables",
+        "difficulty": "medium",
+        "question_text": "Sort RADISH",
+        "options": [
+            {
+                "text": "Root Vegetables",
+                "color": [
+                    180,
+                    120,
+                    80
+                ]
+            },
+            {
+                "text": "Leafy Vegetables",
+                "color": [
+                    80,
+                    180,
+                    80
+                ]
+            },
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-VEG-009",
+        "category": "vegetables",
+        "difficulty": "hard",
+        "question_text": "Sort CUCUMBER",
+        "options": [
+            {
+                "text": "Root Vegetables",
+                "color": [
+                    180,
+                    120,
+                    80
+                ]
+            },
+            {
+                "text": "Leafy Vegetables",
+                "color": [
+                    80,
+                    180,
+                    80
+                ]
+            },
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 2
+    }
+]

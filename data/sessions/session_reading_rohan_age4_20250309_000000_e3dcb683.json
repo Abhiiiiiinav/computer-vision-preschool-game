@@ -1,0 +1,20 @@
+{
+  "session_id": "e3dcb683-55ae-45d5-a293-e1757131c562",
+  "child_id": "rohan_age4",
+  "module_name": "reading",
+  "date": "2025-03-09T00:00:00",
+  "duration_seconds": 163.6,
+  "metrics": {
+    "score": 100,
+    "words_completed": 4,
+    "total_attempts": 7,
+    "mistakes": 3,
+    "accuracy": 57.1,
+    "duration_seconds": 163.6,
+    "categories_correct": [
+      "food",
+      "colours",
+      "body"
+    ]
+  }
+}

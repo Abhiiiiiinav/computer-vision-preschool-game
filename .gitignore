@@ -56,3 +56,4 @@ recordings/
 
 # === Compiled Documentation ===
 docs/_build/
+.kiro/spec

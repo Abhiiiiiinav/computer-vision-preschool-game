@@ -19,11 +19,13 @@ import time
 import sys
 import os
 
-# Add project root to path
-sys.path.insert(0, os.path.join(os.path.dirname(__file__), '..'))
+import pytest
+
+# Skip if pytest collects this — it's an interactive script, not a unit test
+pytestmark = pytest.mark.skip(reason="Interactive camera script, not a unit test. Run directly: python tests/test_camera_basic.py")
 
 
-def test_camera_basic(camera_id: int = 0, width: int = 1280, height: int = 720) -> None:
+def camera_basic_test(camera_id: int = 0, width: int = 1280, height: int = 720) -> None:
     """Test basic camera capture with FPS display."""
     try:
         import cv2
@@ -162,7 +164,7 @@ def test_camera_basic(camera_id: int = 0, width: int = 1280, height: int = 720) 
         print(f"  Duration:     {total_time:.1f}s")
         print(f"  Average FPS:  {frame_count / total_time:.1f}" if total_time > 0 else "  Average FPS:  N/A")
         print(f"  Snapshots:    {snapshot_count}")
-        print(f"  Status:       {'PASS ✓' if frame_count > 0 else 'FAIL ✗'}")
+        print(f"  Status:       {'PASS [OK]' if frame_count > 0 else 'FAIL [FAIL]'}")
         print("=" * 50)
 
 
@@ -173,7 +175,7 @@ def main():
     parser.add_argument("--height", type=int, default=720, help="Height (default: 720)")
     args = parser.parse_args()
 
-    test_camera_basic(args.camera, args.width, args.height)
+    camera_basic_test(args.camera, args.width, args.height)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,21 @@
+{
+  "session_id": "5678dd1e-8530-4115-a6cf-a1009e90a80c",
+  "child_id": "priya_age5",
+  "module_name": "reading",
+  "date": "2025-03-11T00:00:00",
+  "duration_seconds": 154.8,
+  "metrics": {
+    "score": 175,
+    "words_completed": 7,
+    "total_attempts": 8,
+    "mistakes": 1,
+    "accuracy": 87.5,
+    "duration_seconds": 154.8,
+    "categories_correct": [
+      "body",
+      "animals",
+      "actions",
+      "colours"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "session_id": "c300a4c0-8022-4e9f-813b-39f4e729c8b3",
+  "child_id": "96ec23bc",
+  "module_name": "reading",
+  "date": "2026-05-25T10:42:19.175611",
+  "duration_seconds": 130.41,
+  "score": 250,
+  "accuracy": 1.0,
+  "rounds_played": 42,
+  "module_extras": {
+    "score": 250,
+    "words_completed": 10,
+    "total_attempts": 42,
+    "mistakes": 0,
+    "accuracy": 100.0,
+    "duration_seconds": 121.5,
+    "input_mode": "mouse"
+  },
+  "metrics": {
+    "score": 250,
+    "words_completed": 10,
+    "total_attempts": 42,
+    "mistakes": 0,
+    "accuracy": 100.0,
+    "duration_seconds": 121.5,
+    "input_mode": "mouse"
+  }
+}

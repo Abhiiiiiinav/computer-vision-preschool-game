@@ -1,0 +1,11 @@
+{
+  "session_id": "2d8c345f-40af-40a7-9a77-27ad2c3b8026",
+  "child_id": "test_child_adaptive_difficulty",
+  "module_name": "empathy_training",
+  "date": "2026-04-01T18:28:38.882375",
+  "duration_seconds": 120.0,
+  "score": 85,
+  "accuracy": 0.85,
+  "rounds_played": 10,
+  "module_extras": {}
+}

@@ -1,0 +1,10 @@
+{
+  "session_id": "9b2a3d0f-8a18-4a21-9e02-c91635246113",
+  "child_id": "e287d0ac",
+  "module_name": "grab_sort",
+  "date": "2026-03-29T17:55:01.434714",
+  "duration_seconds": 2.21,
+  "metrics": {
+    "error": "'GrabSortGame' object has no attribute 'screen'"
+  }
+}

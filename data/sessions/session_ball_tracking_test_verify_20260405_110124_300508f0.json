@@ -1,0 +1,11 @@
+{
+  "session_id": "300508f0-d9df-449c-9fb5-99790b1ef05b",
+  "child_id": "test_verify",
+  "module_name": "ball_tracking",
+  "date": "2026-04-05T11:01:24.999612",
+  "duration_seconds": 30.0,
+  "score": 75,
+  "accuracy": 0.88,
+  "rounds_played": 10,
+  "module_extras": {}
+}

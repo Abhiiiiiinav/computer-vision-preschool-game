@@ -11,6 +11,7 @@ Usage:
     trajectory = tracker.get_trajectory()
 """
 
+import cv2
 import time
 import math
 import numpy as np
@@ -31,9 +32,9 @@ class BallTracker:
     def __init__(
         self,
         buffer_size: int = 64,
-        smoothing_window: int = 5,
-        max_distance: float = 100.0,
-        occlusion_tolerance: int = 5
+        smoothing_window: int = 7,
+        max_distance: float = 200.0,
+        occlusion_tolerance: int = 15
     ):
         self.buffer_size = buffer_size
         self.smoothing_window = smoothing_window

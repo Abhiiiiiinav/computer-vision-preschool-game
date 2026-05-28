@@ -1,0 +1,15 @@
+{
+  "session_id": "6ecd06c7-3b27-47d4-9a10-2a557962b36f",
+  "child_id": "909be94e",
+  "module_name": "memory_game",
+  "date": "2026-03-28T10:20:00.527379",
+  "duration_seconds": 99.78,
+  "metrics": {
+    "score": 460,
+    "pairs_found": 19,
+    "total_flips": 70,
+    "levels_completed": 5,
+    "accuracy": 54.3,
+    "duration_seconds": 99.0
+  }
+}

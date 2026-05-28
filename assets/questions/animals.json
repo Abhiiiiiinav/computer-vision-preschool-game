@@ -8,15 +8,15 @@
         "options": [
             {
                 "text": "Dog",
-                "image": "dog.png"
+                "image": null
             },
             {
                 "text": "Cow",
-                "image": "cow.png"
+                "image": null
             },
             {
                 "text": "Cat",
-                "image": "cat.png"
+                "image": null
             }
         ],
         "correct_option": 1
@@ -33,10 +33,6 @@
                 "image": "dog.png"
             },
             {
-                "text": "Hen",
-                "image": "hen.png"
-            },
-            {
                 "text": "Horse",
                 "image": "horse.png"
             }
@@ -51,10 +47,6 @@
         "question_image": null,
         "options": [
             {
-                "text": "Cow",
-                "image": "cow.png"
-            },
-            {
                 "text": "Horse",
                 "image": "horse.png"
             },
@@ -63,7 +55,7 @@
                 "image": "cat.png"
             }
         ],
-        "correct_option": 2
+        "correct_option": 1
     },
     {
         "id": "ANI-004",
@@ -74,15 +66,15 @@
         "options": [
             {
                 "text": "Dog",
-                "image": "dog.png"
+                "image": null
             },
             {
                 "text": "Hen",
-                "image": "hen.png"
+                "image": null
             },
             {
                 "text": "Cow",
-                "image": "cow.png"
+                "image": null
             }
         ],
         "correct_option": 1
@@ -96,15 +88,15 @@
         "options": [
             {
                 "text": "Cat",
-                "image": "cat.png"
+                "image": null
             },
             {
                 "text": "Dog",
-                "image": "dog.png"
+                "image": null
             },
             {
                 "text": "Cow",
-                "image": "cow.png"
+                "image": null
             }
         ],
         "correct_option": 2
@@ -206,15 +198,15 @@
         "options": [
             {
                 "text": "Dolphin",
-                "image": "dolphin.png"
+                "image": null
             },
             {
                 "text": "Turtle",
-                "image": "turtle.png"
+                "image": null
             },
             {
                 "text": "Whale",
-                "image": "whale.png"
+                "image": null
             }
         ],
         "correct_option": 1

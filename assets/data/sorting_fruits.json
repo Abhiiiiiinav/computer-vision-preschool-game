@@ -1,0 +1,252 @@
+[
+    {
+        "id": "SORT-FRT-001",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Sort APPLE",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-FRT-002",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Sort BANANA",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-FRT-003",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Sort ORANGE",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-FRT-004",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Sort CARROT",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "SORT-FRT-005",
+        "category": "fruits",
+        "difficulty": "easy",
+        "question_text": "Sort TOMATO",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "SORT-FRT-006",
+        "category": "fruits",
+        "difficulty": "medium",
+        "question_text": "Sort BROCCOLI",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "SORT-FRT-007",
+        "category": "fruits",
+        "difficulty": "medium",
+        "question_text": "Sort MANGO",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-FRT-008",
+        "category": "fruits",
+        "difficulty": "medium",
+        "question_text": "Sort POTATO",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "SORT-FRT-009",
+        "category": "fruits",
+        "difficulty": "hard",
+        "question_text": "Sort GRAPES",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-FRT-010",
+        "category": "fruits",
+        "difficulty": "hard",
+        "question_text": "Sort CUCUMBER",
+        "options": [
+            {
+                "text": "Fruits",
+                "color": [
+                    200,
+                    100,
+                    100
+                ]
+            },
+            {
+                "text": "Vegetables",
+                "color": [
+                    100,
+                    200,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 1
+    }
+]

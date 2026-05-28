@@ -11,6 +11,7 @@ Usage:
 """
 
 import cv2
+import sys
 import time
 import threading
 import numpy as np
@@ -58,18 +59,78 @@ class CameraManager:
 
         self._initialize()
 
-    def _initialize(self, retries: int = 3, delay: float = 2.0) -> None:
-        """Initialize camera with retry logic."""
-        for attempt in range(retries):
-            self._cap = cv2.VideoCapture(self.camera_id)
-            if self._cap.isOpened():
+    def _open_camera_with_timeout(self, camera_id: int, backend_id: int, timeout: float = 5.0):
+        """Try to open a camera with a timeout to prevent infinite hangs.
+
+        Returns:
+            cv2.VideoCapture or None if timed out / failed.
+        """
+        result = [None]
+
+        def _open():
+            cap = cv2.VideoCapture(camera_id, backend_id)
+            result[0] = cap
+
+        t = threading.Thread(target=_open, daemon=True)
+        t.start()
+        t.join(timeout=timeout)
+
+        if t.is_alive():
+            # Timed out — the VideoCapture call is hung
+            return None
+
+        cap = result[0]
+        if cap is not None and cap.isOpened():
+            return cap
+
+        # Failed to open — release if partially created
+        if cap is not None:
+            try:
+                cap.release()
+            except Exception:
+                pass
+        return None
+
+    def _initialize(self, retries: int = 2, delay: float = 1.0) -> None:
+        """Initialize camera with retry logic and multi-backend fallback on Windows."""
+        print(f"[INFO] Initializing camera {self.camera_id}...")
+
+        # On Windows, try DirectShow first (less likely to hang), then others
+        # NOTE: DirectShow uses COM apartment threading — must open on main thread
+        if sys.platform == 'win32':
+            backends = [
+                (cv2.CAP_DSHOW, "DirectShow", False),     # Open directly (COM)
+                (cv2.CAP_MSMF, "Media Foundation", True),  # Use timeout (can hang)
+                (cv2.CAP_ANY, "Auto", False),
+            ]
+        else:
+            backends = [(cv2.CAP_ANY, "Auto", False)]
+
+        for backend_id, backend_name, use_timeout in backends:
+            for attempt in range(retries):
+                print(f"[INFO] Trying {backend_name} backend (attempt {attempt + 1}/{retries})...")
+
+                if use_timeout:
+                    cap = self._open_camera_with_timeout(self.camera_id, backend_id, timeout=5.0)
+                else:
+                    # Open directly on main thread
+                    cap = cv2.VideoCapture(self.camera_id, backend_id)
+                    if not cap.isOpened():
+                        cap.release()
+                        cap = None
+
+                if cap is not None:
+                    self._cap = cap
+                    print(f"[INFO] Camera opened via {backend_name} backend")
+                    break
+                print(f"[WARN] Camera {self.camera_id} ({backend_name}) — attempt {attempt + 1}/{retries} failed or timed out.")
+                time.sleep(delay)
+            if self._cap and self._cap.isOpened():
                 break
-            print(f"[WARN] Camera {self.camera_id} — attempt {attempt + 1}/{retries} failed.")
-            time.sleep(delay)
 
         if not self._cap or not self._cap.isOpened():
             raise RuntimeError(
-                f"Could not open camera {self.camera_id} after {retries} attempts.\n"
+                f"Could not open camera {self.camera_id} after trying all backends.\n"
                 f"Tips: Check connection, try index 1 or 2, close other camera apps."
             )
 
@@ -78,9 +139,27 @@ class CameraManager:
         self._cap.set(cv2.CAP_PROP_FRAME_HEIGHT, self.height)
         self._cap.set(cv2.CAP_PROP_FPS, self.target_fps)
 
-        # Read actual values
-        self.width = int(self._cap.get(cv2.CAP_PROP_FRAME_WIDTH))
-        self.height = int(self._cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+        # Give the camera pipeline time to initialize after settings change
+        time.sleep(1.0)
+
+        # Warmup: read frames until the camera starts delivering data
+        print(f"[INFO] Warming up camera {self.camera_id}...")
+        warmup_frame = None
+        for i in range(30):
+            ret, frame = self._cap.read()
+            if ret and frame is not None and frame.size > 0:
+                warmup_frame = frame
+                print(f"[INFO] Camera warmup complete after {i + 1} reads")
+                break
+            time.sleep(0.2)
+
+        # Get resolution from the actual frame if possible (more reliable)
+        if warmup_frame is not None:
+            self.height, self.width = warmup_frame.shape[:2]
+        else:
+            self.width = int(self._cap.get(cv2.CAP_PROP_FRAME_WIDTH))
+            self.height = int(self._cap.get(cv2.CAP_PROP_FRAME_HEIGHT))
+            print(f"[WARN] Camera warmup did not produce frames. Resolution from driver: {self.width}x{self.height}")
 
         self._start_time = time.monotonic()
         self._fps_time = time.monotonic()
@@ -90,8 +169,14 @@ class CameraManager:
             self._running = True
             self._thread = threading.Thread(target=self._capture_loop, daemon=True)
             self._thread.start()
+            # Wait for first frame from the thread
+            for _ in range(20):
+                with self._lock:
+                    if self._frame is not None:
+                        break
+                time.sleep(0.1)
 
-        print(f"[INFO] Camera {self.camera_id} opened: {self.width}x{self.height}")
+        print(f"[INFO] Camera {self.camera_id} ready: {self.width}x{self.height}")
 
     def _capture_loop(self) -> None:
         """Continuously capture frames in background thread."""

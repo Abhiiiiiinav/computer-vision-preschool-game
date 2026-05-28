@@ -1,0 +1,2465 @@
+{
+  "schema_version": "1.0",
+  "school_name": "My School",
+  "teachers": {
+    "teacher_6fae7dcd": {
+      "teacher_id": "teacher_6fae7dcd",
+      "name": "Ms. Sharma",
+      "pin": "1234",
+      "class_ids": [
+        "class_434a83b2",
+        "class_212d2557"
+      ],
+      "created_date": "2026-03-29"
+    },
+    "teacher_4d8db25d": {
+      "teacher_id": "teacher_4d8db25d",
+      "name": "Mr. Patel",
+      "pin": "5678",
+      "class_ids": [
+        "class_90be5a55"
+      ],
+      "created_date": "2026-03-29"
+    }
+  },
+  "students": {
+    "student_d1b0184b": {
+      "student_id": "student_d1b0184b",
+      "name": "Student 01",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_d1b0184b",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_790b3659": {
+      "student_id": "student_790b3659",
+      "name": "Student 02",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_790b3659",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_5c6fe093": {
+      "student_id": "student_5c6fe093",
+      "name": "Student 03",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_5c6fe093",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_30ea146a": {
+      "student_id": "student_30ea146a",
+      "name": "Student 04",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_30ea146a",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_2a67760a": {
+      "student_id": "student_2a67760a",
+      "name": "Student 05",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_2a67760a",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_f6cc6306": {
+      "student_id": "student_f6cc6306",
+      "name": "Student 06",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "orange",
+      "qr_code": "ECD_student_f6cc6306",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_2b6828d8": {
+      "student_id": "student_2b6828d8",
+      "name": "Student 07",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "pink",
+      "qr_code": "ECD_student_2b6828d8",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_aadd6295": {
+      "student_id": "student_aadd6295",
+      "name": "Student 08",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "teal",
+      "qr_code": "ECD_student_aadd6295",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_7ccc8a49": {
+      "student_id": "student_7ccc8a49",
+      "name": "Student 09",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "coral",
+      "qr_code": "ECD_student_7ccc8a49",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_66f4e55f": {
+      "student_id": "student_66f4e55f",
+      "name": "Student 10",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "elephant",
+      "avatar_color": "amber",
+      "qr_code": "ECD_student_66f4e55f",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_bc47d72d": {
+      "student_id": "student_bc47d72d",
+      "name": "Student 11",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_bc47d72d",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_59471338": {
+      "student_id": "student_59471338",
+      "name": "Student 12",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_59471338",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_2f94aa0f": {
+      "student_id": "student_2f94aa0f",
+      "name": "Student 13",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_2f94aa0f",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_fcff5295": {
+      "student_id": "student_fcff5295",
+      "name": "Student 14",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_fcff5295",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_6f21bf29": {
+      "student_id": "student_6f21bf29",
+      "name": "Student 15",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_6f21bf29",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_8168753f": {
+      "student_id": "student_8168753f",
+      "name": "Student 16",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "orange",
+      "qr_code": "ECD_student_8168753f",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_af71bb89": {
+      "student_id": "student_af71bb89",
+      "name": "Student 17",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "pink",
+      "qr_code": "ECD_student_af71bb89",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_25fcbd8e": {
+      "student_id": "student_25fcbd8e",
+      "name": "Student 18",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "teal",
+      "qr_code": "ECD_student_25fcbd8e",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_8c9524a3": {
+      "student_id": "student_8c9524a3",
+      "name": "Student 19",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "coral",
+      "qr_code": "ECD_student_8c9524a3",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_e2e79186": {
+      "student_id": "student_e2e79186",
+      "name": "Student 20",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "tiger",
+      "avatar_color": "amber",
+      "qr_code": "ECD_student_e2e79186",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_8166d4c1": {
+      "student_id": "student_8166d4c1",
+      "name": "Student 21",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_8166d4c1",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_4ac20918": {
+      "student_id": "student_4ac20918",
+      "name": "Student 22",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_4ac20918",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_a4229003": {
+      "student_id": "student_a4229003",
+      "name": "Student 23",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_a4229003",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_cfcd2f01": {
+      "student_id": "student_cfcd2f01",
+      "name": "Student 24",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_cfcd2f01",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_1fab6971": {
+      "student_id": "student_1fab6971",
+      "name": "Student 25",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_1fab6971",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_c4b77195": {
+      "student_id": "student_c4b77195",
+      "name": "Student 26",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "orange",
+      "qr_code": "ECD_student_c4b77195",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_5eb2b5b6": {
+      "student_id": "student_5eb2b5b6",
+      "name": "Student 27",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "pink",
+      "qr_code": "ECD_student_5eb2b5b6",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_7d3757e9": {
+      "student_id": "student_7d3757e9",
+      "name": "Student 28",
+      "class_id": "class_434a83b2",
+      "age": 5,
+      "avatar_animal": "frog",
+      "avatar_color": "teal",
+      "qr_code": "ECD_student_7d3757e9",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_702b07cf": {
+      "student_id": "student_702b07cf",
+      "name": "Student 01",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_702b07cf",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_c9861391": {
+      "student_id": "student_c9861391",
+      "name": "Student 02",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_c9861391",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_23bf42ab": {
+      "student_id": "student_23bf42ab",
+      "name": "Student 03",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_23bf42ab",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_f27982ee": {
+      "student_id": "student_f27982ee",
+      "name": "Student 04",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_f27982ee",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_2ef37c5f": {
+      "student_id": "student_2ef37c5f",
+      "name": "Student 05",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_2ef37c5f",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_3c582ceb": {
+      "student_id": "student_3c582ceb",
+      "name": "Student 06",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "orange",
+      "qr_code": "ECD_student_3c582ceb",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_f8b85f0f": {
+      "student_id": "student_f8b85f0f",
+      "name": "Student 07",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "pink",
+      "qr_code": "ECD_student_f8b85f0f",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_fc17fdf5": {
+      "student_id": "student_fc17fdf5",
+      "name": "Student 08",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "teal",
+      "qr_code": "ECD_student_fc17fdf5",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_f5179875": {
+      "student_id": "student_f5179875",
+      "name": "Student 09",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "coral",
+      "qr_code": "ECD_student_f5179875",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_e8b8902f": {
+      "student_id": "student_e8b8902f",
+      "name": "Student 10",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "elephant",
+      "avatar_color": "amber",
+      "qr_code": "ECD_student_e8b8902f",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_9f75d077": {
+      "student_id": "student_9f75d077",
+      "name": "Student 11",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_9f75d077",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_c4813d8f": {
+      "student_id": "student_c4813d8f",
+      "name": "Student 12",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_c4813d8f",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_d27f0f49": {
+      "student_id": "student_d27f0f49",
+      "name": "Student 13",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_d27f0f49",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_4f3e75d4": {
+      "student_id": "student_4f3e75d4",
+      "name": "Student 14",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_4f3e75d4",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_013ade08": {
+      "student_id": "student_013ade08",
+      "name": "Student 15",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_013ade08",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_8e5e45a5": {
+      "student_id": "student_8e5e45a5",
+      "name": "Student 16",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "orange",
+      "qr_code": "ECD_student_8e5e45a5",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_294466c7": {
+      "student_id": "student_294466c7",
+      "name": "Student 17",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "pink",
+      "qr_code": "ECD_student_294466c7",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_f21b0f89": {
+      "student_id": "student_f21b0f89",
+      "name": "Student 18",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "teal",
+      "qr_code": "ECD_student_f21b0f89",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_5b204b1c": {
+      "student_id": "student_5b204b1c",
+      "name": "Student 19",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "coral",
+      "qr_code": "ECD_student_5b204b1c",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_b1ccdc83": {
+      "student_id": "student_b1ccdc83",
+      "name": "Student 20",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "tiger",
+      "avatar_color": "amber",
+      "qr_code": "ECD_student_b1ccdc83",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_42a1d263": {
+      "student_id": "student_42a1d263",
+      "name": "Student 21",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "frog",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_42a1d263",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_171e5064": {
+      "student_id": "student_171e5064",
+      "name": "Student 22",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "frog",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_171e5064",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_b36506c9": {
+      "student_id": "student_b36506c9",
+      "name": "Student 23",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "frog",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_b36506c9",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_d9506b3c": {
+      "student_id": "student_d9506b3c",
+      "name": "Student 24",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "frog",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_d9506b3c",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_fa65dc9b": {
+      "student_id": "student_fa65dc9b",
+      "name": "Student 25",
+      "class_id": "class_212d2557",
+      "age": 4,
+      "avatar_animal": "frog",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_fa65dc9b",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_5ca8bfaf": {
+      "student_id": "student_5ca8bfaf",
+      "name": "Student 01",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_5ca8bfaf",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_066033ec": {
+      "student_id": "student_066033ec",
+      "name": "Student 02",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_066033ec",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_71f1f4bd": {
+      "student_id": "student_71f1f4bd",
+      "name": "Student 03",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_71f1f4bd",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_60fe349e": {
+      "student_id": "student_60fe349e",
+      "name": "Student 04",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_60fe349e",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_c1fad93a": {
+      "student_id": "student_c1fad93a",
+      "name": "Student 05",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_c1fad93a",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_439bc256": {
+      "student_id": "student_439bc256",
+      "name": "Student 06",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "orange",
+      "qr_code": "ECD_student_439bc256",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_cec72a00": {
+      "student_id": "student_cec72a00",
+      "name": "Student 07",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "pink",
+      "qr_code": "ECD_student_cec72a00",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_4eddfa40": {
+      "student_id": "student_4eddfa40",
+      "name": "Student 08",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "teal",
+      "qr_code": "ECD_student_4eddfa40",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_f3c5833a": {
+      "student_id": "student_f3c5833a",
+      "name": "Student 09",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "coral",
+      "qr_code": "ECD_student_f3c5833a",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_5cf957cf": {
+      "student_id": "student_5cf957cf",
+      "name": "Student 10",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "elephant",
+      "avatar_color": "amber",
+      "qr_code": "ECD_student_5cf957cf",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_54a04b3c": {
+      "student_id": "student_54a04b3c",
+      "name": "Student 11",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "blue",
+      "qr_code": "ECD_student_54a04b3c",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_2de19c2b": {
+      "student_id": "student_2de19c2b",
+      "name": "Student 12",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "red",
+      "qr_code": "ECD_student_2de19c2b",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_8700eb8b": {
+      "student_id": "student_8700eb8b",
+      "name": "Student 13",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "green",
+      "qr_code": "ECD_student_8700eb8b",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_0864d44b": {
+      "student_id": "student_0864d44b",
+      "name": "Student 14",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "yellow",
+      "qr_code": "ECD_student_0864d44b",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_99275051": {
+      "student_id": "student_99275051",
+      "name": "Student 15",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "purple",
+      "qr_code": "ECD_student_99275051",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_39e8aa70": {
+      "student_id": "student_39e8aa70",
+      "name": "Student 16",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "orange",
+      "qr_code": "ECD_student_39e8aa70",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_6c06f191": {
+      "student_id": "student_6c06f191",
+      "name": "Student 17",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "pink",
+      "qr_code": "ECD_student_6c06f191",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_0e1a221d": {
+      "student_id": "student_0e1a221d",
+      "name": "Student 18",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "teal",
+      "qr_code": "ECD_student_0e1a221d",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_5aecfbf8": {
+      "student_id": "student_5aecfbf8",
+      "name": "Student 19",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "coral",
+      "qr_code": "ECD_student_5aecfbf8",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    },
+    "student_14a746fa": {
+      "student_id": "student_14a746fa",
+      "name": "Student 20",
+      "class_id": "class_90be5a55",
+      "age": 3,
+      "avatar_animal": "tiger",
+      "avatar_color": "amber",
+      "qr_code": "ECD_student_14a746fa",
+      "enrolled_date": "2026-03-29",
+      "summary": {
+        "total_sessions": 0,
+        "total_play_time_min": 0,
+        "last_played": null,
+        "current_difficulty": {},
+        "domain_scores": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        },
+        "velocity": {
+          "gross_motor": 0,
+          "cognitive": 0,
+          "language": 0,
+          "fine_motor": 0,
+          "social_emotional": 0
+        }
+      },
+      "achievements": {},
+      "sessions": []
+    }
+  },
+  "classes": {
+    "class_434a83b2": {
+      "class_id": "class_434a83b2",
+      "name": "Kindergarten A",
+      "teacher_id": "teacher_6fae7dcd",
+      "age_range": "5-6",
+      "student_ids": [
+        "student_d1b0184b",
+        "student_790b3659",
+        "student_5c6fe093",
+        "student_30ea146a",
+        "student_2a67760a",
+        "student_f6cc6306",
+        "student_2b6828d8",
+        "student_aadd6295",
+        "student_7ccc8a49",
+        "student_66f4e55f",
+        "student_bc47d72d",
+        "student_59471338",
+        "student_2f94aa0f",
+        "student_fcff5295",
+        "student_6f21bf29",
+        "student_8168753f",
+        "student_af71bb89",
+        "student_25fcbd8e",
+        "student_8c9524a3",
+        "student_e2e79186",
+        "student_8166d4c1",
+        "student_4ac20918",
+        "student_a4229003",
+        "student_cfcd2f01",
+        "student_1fab6971",
+        "student_c4b77195",
+        "student_5eb2b5b6",
+        "student_7d3757e9"
+      ],
+      "created_date": "2026-03-29"
+    },
+    "class_212d2557": {
+      "class_id": "class_212d2557",
+      "name": "Kindergarten B",
+      "teacher_id": "teacher_6fae7dcd",
+      "age_range": "4-5",
+      "student_ids": [
+        "student_702b07cf",
+        "student_c9861391",
+        "student_23bf42ab",
+        "student_f27982ee",
+        "student_2ef37c5f",
+        "student_3c582ceb",
+        "student_f8b85f0f",
+        "student_fc17fdf5",
+        "student_f5179875",
+        "student_e8b8902f",
+        "student_9f75d077",
+        "student_c4813d8f",
+        "student_d27f0f49",
+        "student_4f3e75d4",
+        "student_013ade08",
+        "student_8e5e45a5",
+        "student_294466c7",
+        "student_f21b0f89",
+        "student_5b204b1c",
+        "student_b1ccdc83",
+        "student_42a1d263",
+        "student_171e5064",
+        "student_b36506c9",
+        "student_d9506b3c",
+        "student_fa65dc9b"
+      ],
+      "created_date": "2026-03-29"
+    },
+    "class_90be5a55": {
+      "class_id": "class_90be5a55",
+      "name": "Nursery",
+      "teacher_id": "teacher_4d8db25d",
+      "age_range": "3-4",
+      "student_ids": [
+        "student_5ca8bfaf",
+        "student_066033ec",
+        "student_71f1f4bd",
+        "student_60fe349e",
+        "student_c1fad93a",
+        "student_439bc256",
+        "student_cec72a00",
+        "student_4eddfa40",
+        "student_f3c5833a",
+        "student_5cf957cf",
+        "student_54a04b3c",
+        "student_2de19c2b",
+        "student_8700eb8b",
+        "student_0864d44b",
+        "student_99275051",
+        "student_39e8aa70",
+        "student_6c06f191",
+        "student_0e1a221d",
+        "student_5aecfbf8",
+        "student_14a746fa"
+      ],
+      "created_date": "2026-03-29"
+    }
+  }
+}

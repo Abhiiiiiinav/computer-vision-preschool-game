@@ -1,0 +1,15 @@
+{
+  "session_id": "975bbcbd-989a-4cc8-b105-bb026be4bb7c",
+  "child_id": "96ec23bc",
+  "module_name": "reading",
+  "date": "2026-03-24T10:12:23.451879",
+  "duration_seconds": 263.08,
+  "metrics": {
+    "score": 25,
+    "words_completed": 1,
+    "total_attempts": 3,
+    "mistakes": 0,
+    "accuracy": 10.0,
+    "duration_seconds": 261.1
+  }
+}

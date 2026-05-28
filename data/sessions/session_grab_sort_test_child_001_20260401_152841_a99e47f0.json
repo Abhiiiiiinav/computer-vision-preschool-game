@@ -1,0 +1,41 @@
+{
+  "session_id": "a99e47f0-47dd-4775-a4a1-c77fac573244",
+  "child_id": "test_child_001",
+  "module_name": "grab_sort",
+  "date": "2026-04-01T15:28:41.500728",
+  "duration_seconds": 245.5,
+  "score": 75,
+  "accuracy": 0.75,
+  "rounds_played": 10,
+  "module_extras": {
+    "objects_sorted": 10,
+    "wrong_bins": 2,
+    "wrong_bin_detail": {
+      "apple→vehicles": 1,
+      "car→fruits": 1
+    },
+    "categories_seen": [
+      "Fruits",
+      "Vehicles",
+      "Animals"
+    ],
+    "streak_max": 5,
+    "difficulty_level": "MEDIUM"
+  },
+  "question_attempts": [
+    {
+      "content_id": "q1",
+      "answer_given": "Fruits",
+      "correct_answer": "Fruits",
+      "is_correct": true,
+      "time_taken_ms": 3200
+    },
+    {
+      "content_id": "q2",
+      "answer_given": "Vehicles",
+      "correct_answer": "Fruits",
+      "is_correct": false,
+      "time_taken_ms": 1800
+    }
+  ]
+}

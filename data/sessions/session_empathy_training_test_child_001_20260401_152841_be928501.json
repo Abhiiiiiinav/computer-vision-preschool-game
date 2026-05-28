@@ -1,0 +1,41 @@
+{
+  "session_id": "be928501-d963-402d-a2d1-2f7acc18601d",
+  "child_id": "test_child_001",
+  "module_name": "empathy_training",
+  "date": "2026-04-01T15:28:41.504728",
+  "duration_seconds": 320.0,
+  "score": 60,
+  "accuracy": 0.6,
+  "rounds_played": 15,
+  "module_extras": {
+    "emotion_attempts": [
+      {
+        "shown": "happy",
+        "chosen": "happy"
+      },
+      {
+        "shown": "sad",
+        "chosen": "sad"
+      },
+      {
+        "shown": "worried",
+        "chosen": "scared"
+      },
+      {
+        "shown": "scared",
+        "chosen": "worried"
+      },
+      {
+        "shown": "happy",
+        "chosen": "happy"
+      }
+    ],
+    "scenario_ids_seen": [
+      "scenario_1",
+      "scenario_2",
+      "scenario_3"
+    ],
+    "correct_emotions": 9,
+    "incorrect_emotions": 6
+  }
+}

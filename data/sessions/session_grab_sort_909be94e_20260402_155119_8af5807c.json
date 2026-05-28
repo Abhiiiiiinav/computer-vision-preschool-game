@@ -1,0 +1,13 @@
+{
+  "session_id": "8af5807c-312e-40c0-b51b-a2ab94a110e6",
+  "child_id": "909be94e",
+  "module_name": "grab_sort",
+  "date": "2026-04-02T15:51:19.857006",
+  "duration_seconds": 8.62,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "error": "name 'json' is not defined"
+  }
+}

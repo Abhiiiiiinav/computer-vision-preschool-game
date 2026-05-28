@@ -1,0 +1,15 @@
+{
+  "session_id": "5226ca8a-0ad8-4d30-bba8-323f017fb90c",
+  "child_id": "aanya_age6",
+  "module_name": "pose_matching",
+  "date": "2025-03-04T00:00:00",
+  "duration_seconds": 73.1,
+  "metrics": {
+    "poses_attempted": 8,
+    "poses_matched": 7,
+    "avg_similarity": 0.68,
+    "best_similarity": 0.92,
+    "accuracy": 87.5,
+    "mode": "quiz"
+  }
+}

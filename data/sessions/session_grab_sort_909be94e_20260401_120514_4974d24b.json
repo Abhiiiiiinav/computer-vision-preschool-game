@@ -1,0 +1,21 @@
+{
+  "session_id": "4974d24b-c4c3-42af-8d01-3326a94f7da1",
+  "child_id": "909be94e",
+  "module_name": "grab_sort",
+  "date": "2026-04-01T12:05:14.317593",
+  "duration_seconds": 22.75,
+  "metrics": {
+    "score": 0,
+    "accuracy": 0.0,
+    "duration": 0.03,
+    "category": "colors",
+    "difficulty": "medium",
+    "metrics": {
+      "objects_sorted": 0,
+      "correct": 0,
+      "wrong_bins": 0,
+      "avg_time": 0,
+      "rounds_completed": 1
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "session_id": "a3961f63-1519-4a94-974e-adf673c8bc13",
+  "child_id": "priya_age5",
+  "module_name": "reading",
+  "date": "2025-03-08T00:00:00",
+  "duration_seconds": 147.7,
+  "metrics": {
+    "score": 125,
+    "words_completed": 5,
+    "total_attempts": 6,
+    "mistakes": 1,
+    "accuracy": 83.3,
+    "duration_seconds": 147.7,
+    "categories_correct": [
+      "food",
+      "actions",
+      "animals"
+    ]
+  }
+}

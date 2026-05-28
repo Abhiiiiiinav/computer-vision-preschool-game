@@ -1,0 +1,13 @@
+{
+  "session_id": "91889e9d-f2e1-450d-9395-42fbcb124a7d",
+  "child_id": "909be94e",
+  "module_name": "grab_sort",
+  "date": "2026-04-15T14:16:50.568312",
+  "duration_seconds": 3.46,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "error": "HandDetector.findDistance() got an unexpected keyword argument 'draw'"
+  }
+}

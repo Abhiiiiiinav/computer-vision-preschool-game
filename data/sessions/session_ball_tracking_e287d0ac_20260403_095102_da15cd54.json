@@ -1,0 +1,14 @@
+{
+  "session_id": "da15cd54-8f4f-41e2-b0b8-75a4c5179fee",
+  "child_id": "e287d0ac",
+  "module_name": "ball_tracking",
+  "date": "2026-04-03T09:51:02.200080",
+  "duration_seconds": 0.01,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "game": "ball_tracking",
+    "mode": "pygame"
+  }
+}

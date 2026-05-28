@@ -1,0 +1,14 @@
+{
+  "session_id": "f7a54366-cabf-4f3a-be1d-f59ff2a7e880",
+  "child_id": "rohan_age4",
+  "module_name": "empathy_training",
+  "date": "2025-03-10T00:00:00",
+  "duration_seconds": 154.4,
+  "metrics": {
+    "score": 74,
+    "scenarios_completed": 10,
+    "correct": 7,
+    "accuracy": 70.0,
+    "duration_seconds": 154.4
+  }
+}

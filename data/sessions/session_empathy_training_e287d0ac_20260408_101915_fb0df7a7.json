@@ -1,0 +1,17 @@
+{
+  "session_id": "fb0df7a7-64b1-4b4f-967c-1c31508f3959",
+  "child_id": "e287d0ac",
+  "module_name": "empathy_training",
+  "date": "2026-04-08T10:19:15.254569",
+  "duration_seconds": 12.89,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "score": 10,
+    "scenarios_completed": 1,
+    "correct": 1,
+    "accuracy": 100.0,
+    "duration_seconds": 10.7
+  }
+}

@@ -1,0 +1,4 @@
+# file: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\src\config_manager.py
+# hypothesis_version: 6.151.9
+
+[0.0, 0.8, 2.0, 5.0, 10.0, 100, 255, 480, 640, 1080, 1920, '.', 'calibration', 'camera', 'confirmation_frames', 'debounce_seconds', 'debug', 'detection', 'enabled', 'fps', 'grid', 'history_size', 'homography_matrix', 'hsv_lower', 'hsv_upper', 'impact', 'index', 'margin', 'max_latency_ms', 'min_contour_area', 'performance', 'position_tolerance', 'r', 'resolution', 'show_fps', 'show_grid', 'show_trajectory', 'smoothing_window', 'surface_height', 'surface_width', 'tracking', 'velocity_threshold', 'w']

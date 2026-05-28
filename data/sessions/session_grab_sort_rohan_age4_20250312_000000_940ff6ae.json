@@ -1,0 +1,17 @@
+{
+  "session_id": "940ff6ae-8538-4fbd-be39-9b31c680638c",
+  "child_id": "rohan_age4",
+  "module_name": "grab_sort",
+  "date": "2025-03-12T00:00:00",
+  "duration_seconds": 130.5,
+  "metrics": {
+    "objects_sorted": 8,
+    "correct": 6,
+    "wrong_bins": 2,
+    "accuracy": 75.0,
+    "avg_time": 10.9,
+    "rounds_completed": 4,
+    "mode": "mouse",
+    "hard_sort_completed": false
+  }
+}

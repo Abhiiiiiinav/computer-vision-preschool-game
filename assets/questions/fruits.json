@@ -29,16 +29,13 @@
         "question_image": null,
         "options": [
             {
-                "text": "Mango",
-                "image": "mango.png"
+                "text": "Mango"
             },
             {
-                "text": "Banana",
-                "image": "banana.png"
+                "text": "Banana"
             },
             {
-                "text": "Apple",
-                "image": "apple.png"
+                "text": "Apple"
             }
         ],
         "correct_option": 1
@@ -117,16 +114,16 @@
         "question_image": null,
         "options": [
             {
-                "text": "Watermelon",
-                "image": "watermelon.png"
+                "text": "Watermelon"
             },
             {
-                "text": "Apple",
-                "image": "apple.png"
+                "text": "Apple"
             },
             {
-                "text": "Mango",
-                "image": "mango.png"
+                "text": "Mango"
+            },
+            {
+                "text": "Banana"
             }
         ],
         "correct_option": 0
@@ -218,5 +215,25 @@
             }
         ],
         "correct_option": 0
+    },
+    {
+        "question_text": "Which fruit is YELLOW and curved?",
+        "options": [
+            {
+                "text": "Mango"
+            },
+            {
+                "text": "Banana"
+            },
+            {
+                "text": "Pineapple"
+            },
+            {
+                "text": "Guava"
+            }
+        ],
+        "correct_option": 1,
+        "difficulty": "easy",
+        "id": "FRT-001"
     }
 ]

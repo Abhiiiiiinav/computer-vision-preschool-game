@@ -1,0 +1,166 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║         ADVANCED GRAB & SORT - QUICK START GUIDE                    ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ WHAT'S NEW                                                           │
+└──────────────────────────────────────────────────────────────────────┘
+
+✓ Multi-Challenge System (Color, Shape, Size)
+✓ Text-to-Speech Feedback
+✓ Enhanced Visual Effects
+✓ 3 Rounds with 6 Cards Each
+✓ Advanced Hand Tracking
+✓ Automatic Fallback System
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ HOW TO PLAY                                                          │
+└──────────────────────────────────────────────────────────────────────┘
+
+1. Launch the game:
+   
+   python main.py
+
+2. Select a child profile
+
+3. Click "Grab & Sort"
+
+4. You'll see:
+   
+   [Launcher] 🎯 Grab & Sort: Using ADVANCED hand tracking mode
+
+5. Game starts with camera window
+
+6. Listen to the instruction (e.g., "Sort by COLOUR")
+
+7. Use hand gestures:
+   👆 Point to move cursor
+   🤏 Pinch to grab card
+   ✋ Release to drop
+
+8. Sort all 6 cards correctly
+
+9. Complete 3 rounds
+
+10. See your final score!
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ CHALLENGES                                                           │
+└──────────────────────────────────────────────────────────────────────┘
+
+Round 1-3 (Random):
+
+  🎨 Sort by COLOR
+     Match: Red → Red tray
+            Blue → Blue tray
+            Green → Green tray
+
+  🔷 Sort by SHAPE
+     Match: Circle → Circle tray
+            Square → Square tray
+            Triangle → Triangle tray
+
+  📏 Sort by SIZE
+     Match: Small → Small tray
+            Medium → Medium tray
+            Large → Large tray
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ VISUAL FEEDBACK                                                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+Gray Circle    = Cursor (not grabbing)
+Green Circle   = Cursor (grabbing)
+Bright Tray    = Hovering over tray
+Red Flash      = Wrong placement (card bounces back)
+Green Card     = Correctly sorted
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ AUDIO FEEDBACK                                                       │
+└──────────────────────────────────────────────────────────────────────┘
+
+"Sort by COLOUR"     = Challenge instruction
+"Well done!"         = Correct placement
+"Try again!"         = Wrong placement
+"Amazing! All sorted!" = Round complete
+"Great job! You sorted X cards correctly!" = Game end
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ CONTROLS                                                             │
+└──────────────────────────────────────────────────────────────────────┘
+
+Hand Gestures:
+  Point    = Move cursor
+  Pinch    = Grab card (bring index + middle finger together)
+  Release  = Drop card
+
+Keyboard:
+  Q or ESC = Quit game
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ TIPS                                                                 │
+└──────────────────────────────────────────────────────────────────────┘
+
+✓ Keep hand clearly visible to camera
+✓ Use good lighting
+✓ Pinch fingers close together to grab
+✓ Listen to the instruction at start of each round
+✓ Look at the card label to see its properties
+✓ Wrong drops bounce back - try again!
+✓ Complete all 3 rounds for full score
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING                                                      │
+└──────────────────────────────────────────────────────────────────────┘
+
+Hand not detected?
+  → Improve lighting
+  → Keep hand in camera view
+  → Move closer to camera
+
+Pinch not working?
+  → Bring fingers closer together
+  → Make sure fingers are visible
+  → Try different hand angle
+
+No audio?
+  → TTS is optional, game works without it
+  → Check system volume
+
+Camera not opening?
+  → Close other camera apps
+  → Check camera permissions
+  → Try restarting the application
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ FALLBACK MODES                                                       │
+└──────────────────────────────────────────────────────────────────────┘
+
+The system automatically selects the best available mode:
+
+1st Choice: Advanced Hand Tracking (Multi-challenge + TTS)
+2nd Choice: Basic Hand Tracking (Simple drag-drop)
+3rd Choice: Mouse Mode (Click and drag)
+
+If you see "Using mouse mode", it means cvzone is not installed.
+The game still works perfectly with mouse controls!
+
+┌──────────────────────────────────────────────────────────────────────┐
+│ SCORING                                                              │
+└──────────────────────────────────────────────────────────────────────┘
+
+Metrics tracked:
+  • Total cards sorted
+  • Correct placements
+  • Wrong placements
+  • Accuracy percentage
+  • Average time per drop
+  • Rounds completed
+
+Try to get 100% accuracy!
+
+═══════════════════════════════════════════════════════════════════════
+
+READY TO PLAY? Run: python main.py
+
+═══════════════════════════════════════════════════════════════════════

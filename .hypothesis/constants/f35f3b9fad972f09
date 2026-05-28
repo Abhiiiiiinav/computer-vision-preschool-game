@@ -1,0 +1,4 @@
+# file: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\core\data_schema.py
+# hypothesis_version: 6.151.9
+
+['%Y-%m-%d', '1.0', '1234', 'My School', 'achievements', 'age', 'age_range', 'avatar_animal', 'avatar_color', 'blue', 'class_id', 'class_ids', 'classes', 'cognitive', 'created_date', 'current_difficulty', 'domain_scores', 'elephant', 'enrolled_date', 'fine_motor', 'gross_motor', 'language', 'last_played', 'name', 'pin', 'qr_code', 'schema_version', 'school_name', 'sessions', 'social_emotional', 'student_id', 'student_ids', 'students', 'summary', 'teacher_id', 'teachers', 'total_play_time_min', 'total_sessions', 'velocity']

@@ -1,0 +1,4 @@
+# file: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\core\api_client.py
+# hypothesis_version: 6.151.9
+
+['/api/ai/recommend', '/api/children', '/api/questions', '/api/sessions', '/health', 'GET', 'POST', 'PUT', '__main__', 'accuracy', 'age', 'beginner', 'category', 'child_id', 'children', 'colors', 'count', 'current_difficulty', 'difficulty', 'duration', 'easy', 'healthy', 'medium', 'metrics', 'module', 'name', 'new_difficulty', 'questions', 'recent_accuracy', 'score', 'session_id', 'sessions', 'skill_level', 'status', 'timestamp', 'weak_areas', '✓ API is online', '✗ API is offline']

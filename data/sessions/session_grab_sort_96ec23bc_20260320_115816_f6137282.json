@@ -1,0 +1,11 @@
+{
+  "session_id": "f6137282-72ed-4052-9e1e-5c90169a0407",
+  "child_id": "96ec23bc",
+  "module_name": "grab_sort",
+  "date": "2026-03-20T11:58:16.617209",
+  "duration_seconds": 120.5,
+  "metrics": {
+    "test": true,
+    "score": 85
+  }
+}

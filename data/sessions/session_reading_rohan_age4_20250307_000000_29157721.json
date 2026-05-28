@@ -1,0 +1,20 @@
+{
+  "session_id": "29157721-3775-41f8-bda0-be839ce5e472",
+  "child_id": "rohan_age4",
+  "module_name": "reading",
+  "date": "2025-03-07T00:00:00",
+  "duration_seconds": 183.9,
+  "metrics": {
+    "score": 100,
+    "words_completed": 4,
+    "total_attempts": 6,
+    "mistakes": 2,
+    "accuracy": 66.7,
+    "duration_seconds": 183.9,
+    "categories_correct": [
+      "actions",
+      "body",
+      "animals"
+    ]
+  }
+}

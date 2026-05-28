@@ -1,0 +1,4 @@
+# file: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\config\config.py
+# hypothesis_version: 6.151.9
+
+[0.1, 0.3, 0.5, 0.7, 2.0, 5.0, 15.0, 20.0, 100, 120, 126, 170, 180, 255, 500, 720, 1280, 50000, 'Comic Sans MS', 'assets/questions/', 'blue', 'easy', 'green', 'grid', 'hard', 'logs/', 'medium', 'questions', 'red', 'red_lower', 'red_upper', 'timed', 'yellow']

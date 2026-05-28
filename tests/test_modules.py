@@ -16,7 +16,7 @@ print("=" * 50)
 
 # 1. BallDetector
 detector = BallDetector(active_color="red")
-print(f"\n✅ BallDetector created (color: {detector.active_color})")
+print(f"\n[PASS] BallDetector created (color: {detector.active_color})")
 
 # 2. BallTracker
 tracker = BallTracker(buffer_size=32)
@@ -24,24 +24,24 @@ tracker.update((100, 100))
 tracker.update((110, 105))
 pos = tracker.get_position()
 vel = tracker.get_velocity()
-print(f"✅ BallTracker: pos={pos}, velocity={vel:.1f} px/s")
+print(f"[PASS] BallTracker: pos={pos}, velocity={vel:.1f} px/s")
 
 # 3. ImpactDetector
 impact = ImpactDetector()
-print(f"✅ ImpactDetector: state={impact.get_state().value}")
+print(f"[PASS] ImpactDetector: state={impact.get_state().value}")
 
 # 4. GridManager
 grid = GridManager(rows=3, cols=3, width=600, height=400)
 cell = grid.get_cell(200, 150)
 center = grid.get_cell_center(1, 1)
-print(f"✅ GridManager: cell at (200,150)={cell}, center of (1,1)={center}")
+print(f"[PASS] GridManager: cell at (200,150)={cell}, center of (1,1)={center}")
 
 # 5. QuestionEngine
 questions = QuestionEngine("assets/questions")
 num = questions.load_questions("all")
 q = questions.get_next_question()
 q_text = q["question_text"] if q else "None"
-print(f"✅ QuestionEngine: {num} questions loaded, first: '{q_text}'")
+print(f"[PASS] QuestionEngine: {num} questions loaded, first: '{q_text}'")
 
 # 6. ScoreManager
 scorer = ScoreManager()
@@ -49,8 +49,8 @@ pts1 = scorer.add_correct(answer_time=3.0)
 pts2 = scorer.add_correct(answer_time=2.0)
 scorer.add_incorrect()
 stats = scorer.get_stats()
-print(f"✅ ScoreManager: score={stats['score']}, accuracy={stats['accuracy']}%, streak_max={stats['max_streak']}")
+print(f"[PASS] ScoreManager: score={stats['score']}, accuracy={stats['accuracy']}%, streak_max={stats['max_streak']}")
 
 print(f"\n{'=' * 50}")
-print(f"  ALL 6 MODULES VERIFIED SUCCESSFULLY ✅")
+print(f"  ALL 6 MODULES VERIFIED SUCCESSFULLY [PASS]")
 print(f"{'=' * 50}")

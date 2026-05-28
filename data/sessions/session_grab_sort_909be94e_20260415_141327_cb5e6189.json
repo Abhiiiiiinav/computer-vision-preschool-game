@@ -1,0 +1,24 @@
+{
+  "session_id": "cb5e6189-4798-4010-a66c-2fd99d383af3",
+  "child_id": "909be94e",
+  "module_name": "grab_sort",
+  "date": "2026-04-15T14:13:27.714614",
+  "duration_seconds": 48.09,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "score": 8,
+    "accuracy": 0.89,
+    "duration": 38.15,
+    "category": "fruits",
+    "difficulty": "medium",
+    "metrics": {
+      "objects_sorted": 9,
+      "correct": 8,
+      "wrong_bins": 1,
+      "avg_time": 8.21,
+      "rounds_completed": 3
+    }
+  }
+}

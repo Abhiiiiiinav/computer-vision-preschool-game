@@ -1,0 +1,15 @@
+{
+  "session_id": "9fc03808-a9b5-4962-a9e6-7ecad7fed80a",
+  "child_id": "rohan_age4",
+  "module_name": "memory_game",
+  "date": "2025-03-09T00:00:00",
+  "duration_seconds": 103.9,
+  "metrics": {
+    "score": 150,
+    "pairs_found": 5,
+    "total_flips": 12,
+    "levels_completed": 2,
+    "accuracy": 62.5,
+    "duration_seconds": 103.9
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "session_id": "f07e4abe-2c01-4457-9596-a30b27a49015",
+  "child_id": "priya_age5",
+  "module_name": "pose_matching",
+  "date": "2025-03-08T00:00:00",
+  "duration_seconds": 251.06,
+  "metrics": {
+    "poses_attempted": 8,
+    "poses_matched": 5,
+    "avg_similarity": 0.61,
+    "best_similarity": 0.76,
+    "accuracy": 62.5,
+    "mode": "quiz"
+  }
+}

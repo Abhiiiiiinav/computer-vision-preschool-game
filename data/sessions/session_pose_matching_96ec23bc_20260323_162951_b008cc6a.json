@@ -1,0 +1,10 @@
+{
+  "session_id": "b008cc6a-89f6-4c8a-8ebf-fc4393694780",
+  "child_id": "96ec23bc",
+  "module_name": "pose_matching",
+  "date": "2026-03-23T16:29:51.079130",
+  "duration_seconds": 5.04,
+  "metrics": {
+    "error": "type object 'Theme' has no attribute 'CARD_BG'"
+  }
+}

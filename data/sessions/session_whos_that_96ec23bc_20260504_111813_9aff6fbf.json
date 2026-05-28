@@ -1,0 +1,18 @@
+{
+  "session_id": "9aff6fbf-8168-448b-87d2-629b5c2f1282",
+  "child_id": "96ec23bc",
+  "module_name": "whos_that",
+  "date": "2026-05-04T11:18:13.519569",
+  "duration_seconds": 80.16,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "riddles_solved": 0,
+    "riddles_attempted": 1,
+    "avg_clues_used": 0.0,
+    "accuracy": 0.0,
+    "total_stars": 0,
+    "input_mode": "mouse"
+  }
+}

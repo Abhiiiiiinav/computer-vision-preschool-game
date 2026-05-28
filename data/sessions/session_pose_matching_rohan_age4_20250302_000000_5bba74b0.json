@@ -1,0 +1,15 @@
+{
+  "session_id": "5bba74b0-670b-4667-b106-425a5ecfca5c",
+  "child_id": "rohan_age4",
+  "module_name": "pose_matching",
+  "date": "2025-03-02T00:00:00",
+  "duration_seconds": 264.86,
+  "metrics": {
+    "poses_attempted": 8,
+    "poses_matched": 4,
+    "avg_similarity": 0.55,
+    "best_similarity": 0.59,
+    "accuracy": 50.0,
+    "mode": "quiz"
+  }
+}

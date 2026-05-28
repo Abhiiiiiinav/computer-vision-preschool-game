@@ -1,0 +1,4 @@
+# file: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\core\session_logger.py
+# hypothesis_version: 6.151.9
+
+[0.0, 1.0, 100, '%Y%m%d_%H%M%S', '.json', 'accuracy', 'ball_tracking', 'child_id', 'data', 'date', 'duration_seconds', 'empathy_training', 'grab_sort', 'max_streak', 'memory_game', 'metrics', 'module_extras', 'module_name', 'pose_matching', 'question_attempts', 'r', 'reading', 'rounds_played', 'score', 'session_id', 'sessions', 'streak', 'utf-8', 'w', 'whos_that']

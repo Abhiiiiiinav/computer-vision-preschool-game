@@ -1,0 +1,24 @@
+{
+  "session_id": "435193f1-8acb-448d-80b7-8408c76d3103",
+  "child_id": "e287d0ac",
+  "module_name": "grab_sort",
+  "date": "2026-04-18T09:41:54.705208",
+  "duration_seconds": 70.66,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "score": 4,
+    "accuracy": 1.0,
+    "duration": 60.12,
+    "category": "animals",
+    "difficulty": "medium",
+    "metrics": {
+      "objects_sorted": 4,
+      "correct": 4,
+      "wrong_bins": 0,
+      "avg_time": 36.16,
+      "rounds_completed": 2
+    }
+  }
+}

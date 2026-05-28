@@ -1,0 +1,156 @@
+﻿============================================================
+FOUND: 34  |  MISSING: 115
+============================================================
+
+--- FOUND (34) ---
+  [OK] Ball Tracking - Animals: cat.png
+  [OK] Ball Tracking - Animals: horse.png
+  [OK] Ball Tracking - Animals: elephant.png
+  [OK] Ball Tracking - Animals: lion.png
+  [OK] Ball Tracking - Animals: tiger.png
+  [OK] Ball Tracking - Animals: monkey.png
+  [OK] Ball Tracking - Animals: fish.png
+  [OK] Ball Tracking - Animals: whale.png
+  [OK] Ball Tracking - Colors: red_circle.png
+  [OK] Ball Tracking - Colors: blue_circle.png
+  [OK] Ball Tracking - Colors: yellow_circle.png
+  [OK] Ball Tracking - Colors: green_circle.png
+  [OK] Ball Tracking - Colors: orange_circle.png
+  [OK] Ball Tracking - Colors: pink_circle.png
+  [OK] Ball Tracking - Colors: brown_circle.png
+  [OK] Ball Tracking - Fruits: apple.png
+  [OK] Ball Tracking - Fruits: banana.png
+  [OK] Ball Tracking - Fruits: orange.png
+  [OK] Ball Tracking - Fruits: mango.png
+  [OK] Ball Tracking - Fruits: grapes.png
+  [OK] Ball Tracking - Fruits: watermelon.png
+  [OK] Ball Tracking - Fruits: strawberry.png
+  [OK] Ball Tracking - Fruits: pineapple.png
+  [OK] Ball Tracking - Fruits: pomegranate.png
+  [OK] Ball Tracking - Vegetables: carrot.png
+  [OK] Ball Tracking - Vegetables: potato.png
+  [OK] Ball Tracking - Vegetables: tomato.png
+  [OK] Ball Tracking - Vegetables: onion.png
+  [OK] Ball Tracking - Vegetables: broccoli.png
+  [OK] Ball Tracking - Vegetables: cabbage.png
+  [OK] Ball Tracking - Vegetables: cucumber.png
+  [OK] Ball Tracking - Vegetables: beetroot.png
+  [OK] Ball Tracking - Vegetables: radish.png
+  [OK] Grab Sort - Sorting Animals: rabbit.png
+
+--- MISSING (115) ---
+  [!!] Ball Tracking - Animals: cow.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\animals)
+  [!!] Ball Tracking - Animals: dog.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\animals)
+  [!!] Ball Tracking - Animals: hen.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\animals)
+  [!!] Ball Tracking - Animals: dolphin.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\animals)
+  [!!] Ball Tracking - Animals: turtle.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\animals)
+  [!!] Ball Tracking - Colors: purple_circle.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\colors)
+  [!!] Ball Tracking - Fruits: kiwi.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\Fruits)
+  [!!] Ball Tracking - Vegetables: spinach.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\vegetables)
+  [!!] Ball Tracking - Vegetables: brinjal.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\vegetables)
+  [!!] Grab Sort - Sorting Colors: fire_truck.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Grab Sort - Sorting Colors: sky.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Grab Sort - Sorting Colors: ocean.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Grab Sort - Sorting Colors: blueberry.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Grab Sort - Sorting Colors: sun.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Grab Sort - Sorting Colors: lemon.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Grab Sort - Sorting Colors: rose.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Grab Sort - Sorting Vegetables: lettuce.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\vegetables)
+  [!!] Grab Sort - Sorting Vegetables: kale.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images\vegetables)
+  [!!] Memory Game: cat.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: dog.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: frog.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: lion.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: penguin.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: butterfly.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: flower.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: apple.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: banana.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: star.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: balloon.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: car.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: house.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: rainbow.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: music.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: pizza.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: ball.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: bee.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: moon.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Memory Game: heart.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\cards)
+  [!!] Empathy Training: happy.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: sad.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: angry.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: scared.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: worried.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: nervous.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: proud.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: hurt.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: excited.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: sorry.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Empathy Training: caring.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\faces)
+  [!!] Reading: cat.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: dog.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: sun.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: cup.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: bus.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: hat.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: pig.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: bed.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: bat.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: fan.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: fish.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: book.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: tree.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: moon.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: duck.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: cake.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: frog.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: star.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: ship.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: bear.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: apple.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: house.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: water.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: train.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: mouse.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: cloud.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: lemon.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: horse.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: plant.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Reading: smile.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\words)
+  [!!] Whos That: giraffe.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: zebra.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: firefighter.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: police.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: doctor.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: teacher.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: hamster.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: pear.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: duck.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: nurse.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: chef.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: ladybug.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: ant.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: tiger.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: bear.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: wolf.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: corn.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: owl.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: parrot.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: burger.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: pasta.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: sandwich.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: bird.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: dragonfly.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: principal.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: librarian.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: coach.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: shark.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: cherry.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: raspberry.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: grape.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: cloud.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: lightning.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: sunset.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: bush.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)
+  [!!] Whos That: grass.png  (dir: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\assets\images)

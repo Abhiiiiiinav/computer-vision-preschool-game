@@ -1,0 +1,134 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                    FRONTEND TO BACKEND MODULE MAPPING                         ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          HOME PAGE (main.py)                                │
+│                     "Hi, Aanya! What would you like to learn today?"        │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                              ROW 1 - TOP MODULES                              ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐
+│   🏐 Ball Tracking   │  │  🤸 Pose Matching    │  │ 😊 Empathy Training  │  │   🧠 Memory Game     │
+│                      │  │                      │  │                      │  │                      │
+│ Throw balls to       │  │ Match body poses     │  │ Learn about emotions │  │ Find matching card   │
+│ answer questions!    │  │ with targets!        │  │ & feelings           │  │ pairs                │
+│                      │  │                      │  │                      │  │                      │
+│ [Teal Card]          │  │ [Coral Card]         │  │ [Amber Card]         │  │ [Mint Card]          │
+└──────────────────────┘  └──────────────────────┘  └──────────────────────┘  └──────────────────────┘
+         │                          │                          │                          │
+         ▼                          ▼                          ▼                          ▼
+┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐
+│  src/main.py         │  │ modules/pose_        │  │ modules/empathy_     │  │ modules/memory_      │
+│  (subprocess)        │  │ matching/pose_game.py│  │ training/empathy_    │  │ game/memory_game.py  │
+│                      │  │                      │  │ game.py              │  │                      │
+│  Special handling    │  │  run(child_id)       │  │  run(child_id)       │  │  run(child_id)       │
+└──────────────────────┘  └──────────────────────┘  └──────────────────────┘  └──────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                            ROW 2 - BOTTOM MODULES                             ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+        ┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐
+        │    📖 Reading        │  │   🎯 Grab & Sort     │  │   🔍 Who's That?     │
+        │                      │  │                      │  │                      │
+        │ Words, letters &     │  │ Sort objects by      │  │ Find objects by      │
+        │ phonics              │  │ colour & shape       │  │ their features       │
+        │                      │  │                      │  │                      │
+        │ [Sky Blue Card]      │  │ [Purple Card]        │  │ [Pink Card]          │
+        └──────────────────────┘  └──────────────────────┘  └──────────────────────┘
+                 │                          │                          │
+                 ▼                          ▼                          ▼
+        ┌──────────────────────┐  ┌──────────────────────┐  ┌──────────────────────┐
+        │ modules/reading/     │  │ modules/grab_sort/   │  │ modules/whos_that/   │
+        │ reading_game.py      │  │ grab_sort_game.py    │  │ whos_that_game.py    │
+        │                      │  │                      │  │                      │
+        │  run(child_id)       │  │  run(child_id) ✨    │  │  run(child_id) ✨    │
+        └──────────────────────┘  └──────────────────────┘  └──────────────────────┘
+                                          NEW!                      NEW!
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                              EXECUTION FLOW                                   ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+1. USER CLICKS CARD
+   └─> _handle_module_select_event(event)
+       └─> Detects which card was clicked
+
+2. LAUNCH MODULE
+   └─> _launch_module(module_name)
+       ├─> Import: from modules.{module}/game.py import run
+       ├─> Execute: metrics = run(child_id)
+       └─> Module opens in new Pygame window
+
+3. GAME PLAYS
+   └─> Child plays the game
+       └─> Game tracks metrics (score, accuracy, time, etc.)
+
+4. GAME ENDS
+   └─> Module returns metrics dictionary
+       └─> Example: {"accuracy": 85.5, "score": 120, "rounds": 10}
+
+5. SESSION LOGGING
+   └─> session_logger.log(child_id, module_name, duration, metrics)
+       ├─> Creates session file in data/sessions/
+       └─> Updates child profile with session_id
+
+6. RETURN TO MENU
+   └─> Launcher screen reappears
+       └─> User can select another module or exit
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                           NEWLY IMPLEMENTED MODULES                           ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+✨ GRAB & SORT (modules/grab_sort/grab_sort_game.py)
+   ├─ Drag-and-drop object sorting game
+   ├─ 10 rounds with 3 objects per round
+   ├─ Categories: colors, animals, shapes, food groups
+   └─ Returns: objects_sorted, correct, wrong_bins, accuracy, avg_time
+
+✨ WHO'S THAT? (modules/whos_that/whos_that_game.py)
+   ├─ Progressive clue-based mystery game
+   ├─ 20 riddles with 3 clues each (habitat, sound, feature)
+   ├─ Star rating system (1-3 stars based on clues used)
+   └─ Returns: riddles_solved, avg_clues_used, accuracy, total_stars
+
+✨ POSE MATCHING (modules/pose_matching/pose_game.py)
+   ├─ Camera-based pose mirroring game
+   ├─ 8 target poses with real-time similarity scoring
+   ├─ Requires ≥82% similarity for success
+   └─ Returns: poses_attempted, poses_matched, avg_similarity, best_similarity
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                              TESTING CHECKLIST                                ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+□ Launch main.py
+□ Create or select a child profile
+□ Test Ball Tracking (existing)
+□ Test Pose Matching (camera required)
+□ Test Empathy Training (existing)
+□ Test Memory Game (existing)
+□ Test Reading (existing)
+□ Test Grab & Sort ✨ NEW
+□ Test Who's That? ✨ NEW
+□ Verify session logs in data/sessions/
+□ Check child profile updates with session IDs
+□ Test ESC key exits cleanly from each module
+□ Verify smooth transitions between launcher and modules
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                                  STATUS                                       ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+✅ All 7 modules are implemented
+✅ All modules integrated with launcher
+✅ Frontend UI configured with colors, icons, descriptions
+✅ Session logging works for all modules
+✅ Metrics tracking implemented
+✅ Ready for testing!
+

@@ -1,0 +1,10 @@
+{
+  "session_id": "face07ac-cf80-4dde-a886-030f29806af1",
+  "child_id": "96ec23bc",
+  "module_name": "ball_tracking",
+  "date": "2026-03-20T12:40:43.124554",
+  "duration_seconds": 46.72,
+  "metrics": {
+    "error": "cannot access local variable 'run_module' where it is not associated with a value"
+  }
+}

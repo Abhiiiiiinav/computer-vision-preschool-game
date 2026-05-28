@@ -1,0 +1,184 @@
+[
+    {
+        "id": "WT-001",
+        "answer": "Elephant",
+        "clues": {
+            "habitat": "Lives in Africa and Asia",
+            "sound": "Makes a loud trumpet sound",
+            "feature": "Has a long trunk and big ears"
+        },
+        "options": [
+            "Elephant",
+            "Giraffe",
+            "Lion"
+        ]
+    },
+    {
+        "id": "WT-002",
+        "answer": "Apple",
+        "clues": {
+            "habitat": "Grows on trees in orchards",
+            "sound": "Makes a crunch when you bite it",
+            "feature": "Round red or green fruit"
+        },
+        "options": [
+            "Apple",
+            "Banana",
+            "Orange"
+        ]
+    },
+    {
+        "id": "WT-004",
+        "answer": "Cat",
+        "clues": {
+            "habitat": "Lives in homes as a pet",
+            "sound": "Says meow and purrs",
+            "feature": "Has whiskers and soft fur"
+        },
+        "options": [
+            "Cat",
+            "Dog",
+            "Rabbit"
+        ]
+    },
+    {
+        "id": "WT-005",
+        "answer": "Banana",
+        "clues": {
+            "habitat": "Grows in tropical places",
+            "sound": "Peels with a soft sound",
+            "feature": "Long yellow fruit"
+        },
+        "options": [
+            "Banana",
+            "Apple",
+            "Orange",
+            "Pear"
+        ]
+    },
+    {
+        "id": "WT-006",
+        "answer": "Frog",
+        "emoji": "",
+        "clues": {
+            "habitat": "Lives near ponds and water",
+            "sound": "Says ribbit ribbit",
+            "feature": "Hops and has long legs"
+        },
+        "options": [
+            "Frog",
+            "Fish",
+            "Duck",
+            "Goat"
+        ]
+    },
+    {
+        "id": "WT-008",
+        "answer": "Bee",
+        "clues": {
+            "habitat": "Lives in hives with other bees",
+            "sound": "Makes a buzzing sound",
+            "feature": "Yellow and black stripes"
+        },
+        "options": [
+            "Bee",
+            "Butterfly"
+        ]
+    },
+    {
+        "id": "WT-009",
+        "answer": "Lion",
+        "clues": {
+            "habitat": "Lives in Africa on the savanna",
+            "sound": "Makes a loud roar",
+            "feature": "Has a big mane around its head"
+        },
+        "options": [
+            "Lion",
+            "Tiger",
+            "Bear"
+        ]
+    },
+    {
+        "id": "WT-010",
+        "answer": "Carrot",
+        "clues": {
+            "habitat": "Grows underground in gardens",
+            "sound": "Crunches when you eat it",
+            "feature": "Orange vegetable with green top"
+        },
+        "options": [
+            "Carrot",
+            "Potato",
+            "Tomato"
+        ]
+    },
+    {
+        "id": "WT-011",
+        "answer": "Penguin",
+        "clues": {
+            "habitat": "Lives in cold icy places",
+            "sound": "Makes honking sounds",
+            "feature": "Black and white bird that can't fly"
+        },
+        "options": [
+            "Penguin",
+            "Duck"
+        ]
+    },
+    {
+        "id": "WT-013",
+        "answer": "Butterfly",
+        "clues": {
+            "habitat": "Flies in gardens and fields",
+            "sound": "Flutters silently",
+            "feature": "Has colorful wings"
+        },
+        "options": [
+            "Butterfly",
+            "Bee"
+        ]
+    },
+    {
+        "id": "WT-015",
+        "answer": "Fish",
+        "clues": {
+            "habitat": "Lives underwater in oceans",
+            "sound": "Swims silently",
+            "feature": "Has fins and scales"
+        },
+        "options": [
+            "Fish",
+            "Shark",
+            "Panda",
+            "Whale"
+        ]
+    },
+    {
+        "id": "WT-016",
+        "answer": "Strawberry",
+        "clues": {
+            "habitat": "Grows on plants close to ground",
+            "sound": "Soft when you bite it",
+            "feature": "Red fruit with tiny seeds outside"
+        },
+        "options": [
+            "Strawberry",
+            "Cherry"
+        ]
+    },
+    {
+        "id": "WT-017",
+        "answer": "Dog",
+        "clues": {
+            "habitat": "Lives with families as a pet",
+            "sound": "Says woof and barks",
+            "feature": "Wags tail when happy"
+        },
+        "options": [
+            "Dog",
+            "Cat",
+            "Rabbit"
+        ]
+    }
+]

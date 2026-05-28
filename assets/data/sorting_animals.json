@@ -1,0 +1,266 @@
+[
+    {
+        "id": "SORT-ANI-001",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Sort ELEPHANT",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-ANI-002",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Sort LION",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-ANI-003",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Sort TIGER",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    },
+    {
+        "id": "SORT-ANI-005",
+        "category": "animals",
+        "difficulty": "easy",
+        "question_text": "Sort HORSE",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 1
+    },
+    {
+        "id": "SORT-ANI-007",
+        "category": "animals",
+        "difficulty": "medium",
+        "question_text": "Sort DOG",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "SORT-ANI-008",
+        "category": "animals",
+        "difficulty": "medium",
+        "question_text": "Sort CAT",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "SORT-ANI-009",
+        "category": "animals",
+        "difficulty": "medium",
+        "question_text": "Sort RABBIT",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 2
+    },
+    {
+        "id": "SORT-ANI-010",
+        "category": "animals",
+        "difficulty": "hard",
+        "question_text": "Sort MONKEY",
+        "options": [
+            {
+                "text": "Wild Animals",
+                "color": [
+                    100,
+                    150,
+                    200
+                ]
+            },
+            {
+                "text": "Farm Animals",
+                "color": [
+                    150,
+                    200,
+                    100
+                ]
+            },
+            {
+                "text": "Pets",
+                "color": [
+                    200,
+                    150,
+                    100
+                ]
+            }
+        ],
+        "correct_option": 0
+    }
+]

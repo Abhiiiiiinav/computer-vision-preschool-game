@@ -1,0 +1,13 @@
+{
+  "session_id": "3b57d152-a628-4564-8df9-7e97e56155a0",
+  "child_id": "e287d0ac",
+  "module_name": "whos_that",
+  "date": "2026-04-08T15:34:37.324518",
+  "duration_seconds": 2.05,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "error": "'emoji'"
+  }
+}

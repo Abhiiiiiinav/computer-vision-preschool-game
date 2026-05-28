@@ -1,0 +1,14 @@
+{
+  "session_id": "8b9d171e-1ebf-45c1-9887-e4e475a051e3",
+  "child_id": "96ec23bc",
+  "module_name": "whos_that",
+  "date": "2026-03-23T16:29:15.583871",
+  "duration_seconds": 691.44,
+  "metrics": {
+    "riddles_solved": 5,
+    "riddles_attempted": 6,
+    "avg_clues_used": 2.0,
+    "accuracy": 83.3,
+    "total_stars": 8
+  }
+}

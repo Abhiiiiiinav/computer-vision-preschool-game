@@ -1,0 +1,116 @@
+# Implementation Plan
+
+- [x] 1. Write bug condition exploration test
+  - **Property 1: Bug Condition** - Unicode Emoji Detection Across Codebase
+  - **CRITICAL**: This test MUST FAIL on unfixed code - failure confirms the bug exists
+  - **DO NOT attempt to fix the test or the code when it fails**
+  - **NOTE**: This test encodes the expected behavior - it will validate the fix when it passes after implementation
+  - **GOAL**: Surface counterexamples that demonstrate emojis exist in documentation, Python code, and test files
+  - **Scoped PBT Approach**: Search all .md and .py files for Unicode emoji characters in specific ranges (U+1F300-U+1F9FF, U+2600-U+26FF, U+2700-U+27BF, U+2300-U+23FF, U+2190-U+21FF)
+  - Test that NO files contain emoji characters (from Bug Condition in design: containsEmojiCharacter returns false for all files)
+  - Search documentation files (.md) for emojis like 📊, 🎯, ✅, ❌, 🔄, 💡, 🚀, 👉
+  - Search Python test files for emojis in print statements like ✓, ✅, ❌
+  - Search Python application code for UI text emojis like 🔧, 🔒, 🚪
+  - Search test launcher files for mode indicator emojis like 🤚, 🖱️, 💡
+  - Run test on UNFIXED code
+  - **EXPECTED OUTCOME**: Test FAILS (this is correct - it proves emojis exist in the codebase)
+  - Document counterexamples found: specific files and line numbers where emojis appear
+  - Mark task complete when test is written, run, and failures are documented
+  - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5_
+
+- [x] 2. Write preservation property tests (BEFORE implementing fix)
+  - **Property 2: Preservation** - Non-Emoji Content Remains Unchanged
+  - **IMPORTANT**: Follow observation-first methodology
+  - Observe behavior on UNFIXED code for non-emoji content
+  - Capture checksums/hashes of content sections that do NOT contain emojis:
+    - Python function definitions, imports, class structures, and logic
+    - Test assertions and test case logic (excluding print statements with emojis)
+    - Markdown structure: code blocks, tables, lists, ASCII art, box-drawing characters
+    - Whitespace: indentation, line breaks, spacing
+    - ASCII special characters already in use (-, |, +, =, *, #, etc.)
+  - Write property-based tests capturing observed behavior patterns from Preservation Requirements
+  - Property-based testing generates many test cases for stronger guarantees
+  - Test that for all lines NOT containing emojis, content remains byte-for-byte identical
+  - Test that code logic, test assertions, and documentation structure are preserved
+  - Test that ASCII art alignment and box-drawing characters remain unchanged
+  - Run tests on UNFIXED code
+  - **EXPECTED OUTCOME**: Tests PASS (this confirms baseline behavior to preserve)
+  - Mark task complete when tests are written, run, and passing on unfixed code
+  - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.5_
+
+- [ ] 3. Fix for emoji removal across codebase
+
+  - [x] 3.1 Replace emojis in documentation files (markdown)
+    - Replace header emojis: 📊, 🎯, 🏗️, 🎮, 📅, 📈, 🎓, 📚, 📋 → [*]
+    - Replace status indicators: ✅, ✓ → [OK] or [PASS]
+    - Replace status indicators: ❌ → [FAIL] or [X]
+    - Replace status indicators: 🔄 → [~]
+    - Replace action markers: 🚀 → [->]
+    - Replace navigation arrows: 👉 → [->]
+    - Replace tips/hints: 💡 → [TIP] or [!]
+    - Replace module icons: 🏐 → [BALL], 🤸 → [POSE], 😊 → [EMOT], 🧠 → [BRAIN], 📖 → [BOOK], 🔍 → [SEARCH]
+    - Replace other emojis: 📞, 🎉 → [*]
+    - Files to update: VISUAL_PROJECT_OVERVIEW.md, START_HERE.md, README.md, and other documentation files
+    - _Bug_Condition: isBugCondition(input) where input.fileType = 'markdown' AND containsEmojiCharacter(input.text)_
+    - _Expected_Behavior: All emojis replaced with ASCII special characters that render universally_
+    - _Preservation: All non-emoji text, markdown structure, code blocks, tables, ASCII art remain unchanged_
+    - _Requirements: 1.1, 2.1, 3.1_
+
+  - [x] 3.2 Replace emojis in Python test files
+    - Replace success indicators in print statements: ✓ → [OK], ✅ → [PASS]
+    - Replace failure indicators in print statements: ❌ → [FAIL]
+    - Files to update: test_task_2_1_5_integration.py and other test files with emoji print statements
+    - _Bug_Condition: isBugCondition(input) where input.fileType = 'python' AND input.context = 'test_output' AND containsEmojiCharacter(input.text)_
+    - _Expected_Behavior: All test output emojis replaced with ASCII text markers_
+    - _Preservation: All test logic, assertions, and test cases remain unchanged_
+    - _Requirements: 1.2, 2.2, 3.2, 3.3_
+
+  - [-] 3.3 Replace emojis in Python application code (UI text)
+    - Replace admin panel title: 🔧 → [ADMIN]
+    - Replace lock icon: 🔒 → [LOCK]
+    - Replace logout button: 🚪 → [EXIT]
+    - File to update: teacher_admin.py (or similar UI files)
+    - _Bug_Condition: isBugCondition(input) where input.fileType = 'python' AND input.context = 'ui_text' AND containsEmojiCharacter(input.text)_
+    - _Expected_Behavior: All UI text emojis replaced with ASCII labels accessible to screen readers_
+    - _Preservation: All Python code logic, function signatures, and control flow remain unchanged_
+    - _Requirements: 1.3, 2.3, 3.2, 3.4_
+
+  - [x] 3.4 Replace emojis in test launcher files
+    - Replace hand tracking mode: 🤚 → [HAND]
+    - Replace mouse mode: 🖱️ → [MOUSE]
+    - Replace tips: 💡 → [TIP]
+    - Replace success indicators: ✓ → [OK]
+    - File to update: test_launcher_simulation.py and similar launcher files
+    - _Bug_Condition: isBugCondition(input) where input.fileType = 'python' AND input.context = 'test_output' AND containsEmojiCharacter(input.text)_
+    - _Expected_Behavior: All launcher emojis replaced with ASCII markers_
+    - _Preservation: All launcher logic and test execution flow remain unchanged_
+    - _Requirements: 1.4, 2.4, 3.2, 3.4_
+
+  - [x] 3.5 Verify bug condition exploration test now passes
+    - **Property 1: Expected Behavior** - No Unicode Emojis Remain in Codebase
+    - **IMPORTANT**: Re-run the SAME test from task 1 - do NOT write a new test
+    - The test from task 1 encodes the expected behavior (no emojis in codebase)
+    - When this test passes, it confirms all emojis have been replaced
+    - Run bug condition exploration test from step 1
+    - **EXPECTED OUTCOME**: Test PASSES (confirms all emojis replaced with ASCII)
+    - Verify search for emoji characters returns zero results
+    - _Requirements: Expected Behavior Properties from design (2.1, 2.2, 2.3, 2.4, 2.5)_
+
+  - [x] 3.6 Verify preservation tests still pass
+    - **Property 2: Preservation** - Non-Emoji Content Unchanged
+    - **IMPORTANT**: Re-run the SAME tests from task 2 - do NOT write new tests
+    - Run preservation property tests from step 2
+    - **EXPECTED OUTCOME**: Tests PASS (confirms no regressions)
+    - Verify checksums/hashes of non-emoji content sections match original values
+    - Verify code logic, test assertions, and documentation structure unchanged
+    - Confirm all tests still pass after fix (no regressions)
+
+- [x] 4. Checkpoint - Ensure all tests pass
+  - Verify bug condition test passes (no emojis remain)
+  - Verify preservation tests pass (non-emoji content unchanged)
+  - Verify Python syntax is valid in all modified files
+  - Verify markdown structure is intact in all modified documentation
+  - Test that teacher_admin.py launches correctly with ASCII replacements
+  - Test that test output is readable in Windows Command Prompt and Linux terminals
+  - Verify ASCII replacements maintain similar visual alignment in ASCII art
+  - Ensure all tests pass, ask the user if questions arise

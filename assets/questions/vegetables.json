@@ -118,15 +118,15 @@
         "options": [
             {
                 "text": "Spinach",
-                "image": "spinach.png"
+                "image": null
             },
             {
                 "text": "Potato",
-                "image": "potato.png"
+                "image": null
             },
             {
                 "text": "Onion",
-                "image": "onion.png"
+                "image": null
             }
         ],
         "correct_option": 0
@@ -176,38 +176,12 @@
         "correct_option": 0
     },
     {
-        "id": "VEG-009",
-        "category": "vegetables",
-        "difficulty": "hard",
-        "question_text": "Which vegetable is PURPLE and shiny?",
-        "question_image": null,
-        "options": [
-            {
-                "text": "Beetroot",
-                "image": "beetroot.png"
-            },
-            {
-                "text": "Brinjal",
-                "image": "brinjal.png"
-            },
-            {
-                "text": "Radish",
-                "image": "radish.png"
-            }
-        ],
-        "correct_option": 1
-    },
-    {
         "id": "VEG-010",
         "category": "vegetables",
         "difficulty": "hard",
         "question_text": "Which vegetable grows UNDERGROUND and is dark red?",
         "question_image": null,
         "options": [
-            {
-                "text": "Brinjal",
-                "image": "brinjal.png"
-            },
             {
                 "text": "Cabbage",
                 "image": "cabbage.png"
@@ -217,6 +191,6 @@
                 "image": "beetroot.png"
             }
         ],
-        "correct_option": 2
+        "correct_option": 1
     }
 ]

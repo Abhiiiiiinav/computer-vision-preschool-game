@@ -34,6 +34,16 @@ HSV_RANGES = {
     "yellow": ((20, 100, 100), (35, 255, 255)),
 }
 
+# BGR color mapping for drawing overlays
+COLOR_BGR = {
+    "red_lower": (0, 0, 255),
+    "red_upper": (0, 0, 255),
+    "red": (0, 0, 255),
+    "green": (0, 255, 0),
+    "blue": (255, 0, 0),
+    "yellow": (0, 255, 255)
+}
+
 # Active ball color for detection
 ACTIVE_BALL_COLOR = "red"
 

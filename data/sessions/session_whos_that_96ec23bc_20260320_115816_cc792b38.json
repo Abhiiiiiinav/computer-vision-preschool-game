@@ -1,0 +1,11 @@
+{
+  "session_id": "cc792b38-4507-4bb7-85d7-7390d78e55bd",
+  "child_id": "96ec23bc",
+  "module_name": "whos_that",
+  "date": "2026-03-20T11:58:16.619092",
+  "duration_seconds": 120.5,
+  "metrics": {
+    "test": true,
+    "score": 85
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "session_id": "cd36954b-30ee-4d7f-9724-f9ecca33acb3",
+  "child_id": "test_child_adaptive_difficulty",
+  "module_name": "ball_tracking",
+  "date": "2026-04-01T18:20:37.526812",
+  "duration_seconds": 120.0,
+  "score": 86,
+  "accuracy": 0.86,
+  "rounds_played": 10,
+  "module_extras": {}
+}

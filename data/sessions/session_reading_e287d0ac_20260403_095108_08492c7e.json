@@ -1,0 +1,18 @@
+{
+  "session_id": "08492c7e-3e7c-4de4-91ae-f5a84cbaadec",
+  "child_id": "e287d0ac",
+  "module_name": "reading",
+  "date": "2026-04-03T09:51:08.028050",
+  "duration_seconds": 3.57,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "score": 0,
+    "words_completed": 0,
+    "total_attempts": 0,
+    "mistakes": 0,
+    "accuracy": 0.0,
+    "duration_seconds": 2.9
+  }
+}

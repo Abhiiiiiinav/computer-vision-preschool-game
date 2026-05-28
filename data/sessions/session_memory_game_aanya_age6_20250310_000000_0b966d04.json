@@ -1,0 +1,15 @@
+{
+  "session_id": "0b966d04-f2a4-46ff-b9c8-548169c1900f",
+  "child_id": "aanya_age6",
+  "module_name": "memory_game",
+  "date": "2025-03-10T00:00:00",
+  "duration_seconds": 20.8,
+  "metrics": {
+    "score": 180,
+    "pairs_found": 6,
+    "total_flips": 12,
+    "levels_completed": 3,
+    "accuracy": 75.0,
+    "duration_seconds": 20.8
+  }
+}

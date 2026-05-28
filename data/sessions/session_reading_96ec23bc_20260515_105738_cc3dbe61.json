@@ -1,0 +1,19 @@
+{
+  "session_id": "cc3dbe61-6933-404b-8184-0690bd12b1c5",
+  "child_id": "96ec23bc",
+  "module_name": "reading",
+  "date": "2026-05-15T10:57:38.159651",
+  "duration_seconds": 162.38,
+  "score": 0,
+  "accuracy": 0.0,
+  "rounds_played": 0,
+  "module_extras": {
+    "score": 219,
+    "words_completed": 10,
+    "total_attempts": 58,
+    "mistakes": 5,
+    "accuracy": 100.0,
+    "duration_seconds": 148.3,
+    "input_mode": "mouse"
+  }
+}

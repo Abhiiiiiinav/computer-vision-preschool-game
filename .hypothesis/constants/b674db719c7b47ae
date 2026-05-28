@@ -1,0 +1,4 @@
+# file: C:\Users\abhin\OneDrive\Documents\MY Coding Space\Learning Topics\Smart_Learning_system_for Early Education\src\calibration\calibration_manager.py
+# hypothesis_version: 6.151.9
+
+[0.5, 0.6, 0.7, 0.8, 5.0, 255, 600, 720, 800, 1280, '=', 'BOTTOM-LEFT', 'BOTTOM-RIGHT', 'TOP-LEFT', 'TOP-RIGHT', 'c', 'calibration_data.npz', 'camera', 'camera_points', 'config', 'homography', 'inf', 'inverse_homography', 'projection', 'projection_points', 'q', 'r', 'reprojection_error']

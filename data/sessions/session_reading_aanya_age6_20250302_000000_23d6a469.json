@@ -1,0 +1,20 @@
+{
+  "session_id": "23d6a469-203d-479c-8d13-08ad6e2a7de6",
+  "child_id": "aanya_age6",
+  "module_name": "reading",
+  "date": "2025-03-02T00:00:00",
+  "duration_seconds": 193.3,
+  "metrics": {
+    "score": 100,
+    "words_completed": 4,
+    "total_attempts": 5,
+    "mistakes": 1,
+    "accuracy": 80.0,
+    "duration_seconds": 193.3,
+    "categories_correct": [
+      "animals",
+      "colours",
+      "actions"
+    ]
+  }
+}

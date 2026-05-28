@@ -1,0 +1,124 @@
+# Implementation Plan
+
+- [-] 1. Write bug condition exploration test
+  - **Property 1: Bug Condition** - Flickering Detection Under Steady Object
+  - **CRITICAL**: This test MUST FAIL on unfixed code - failure confirms the bug exists
+  - **DO NOT attempt to fix the test or the code when it fails**
+  - **NOTE**: This test encodes the expected behavior - it will validate the fix when it passes after implementation
+  - **GOAL**: Surface counterexamples that demonstrate the bug exists
+  - **Scoped PBT Approach**: For deterministic bugs, scope the property to the concrete failing case(s) to ensure reproducibility
+  - Test implementation details from Bug Condition in design:
+    - Simulate holding a steady shape (circle) for 90 frames (3 seconds at 30 FPS)
+    - Assert detection remains "Circle" for at least 85% of frames after initial stabilization
+    - Simulate holding a steady color (red) for 90 frames
+    - Assert detection remains "Red" for at least 85% of frames after initial stabilization
+    - Test confidence score variance - assert variance < 0.15 for steady object
+    - Test hysteresis absence - inject single-frame noise and verify system incorrectly switches immediately
+  - The test assertions should match the Expected Behavior Properties from design:
+    - Stable detection maintained for 2-3 seconds without flickering
+    - Confidence scores smoothed with low variance
+    - Single-frame noise filtered by hysteresis
+  - Run test on UNFIXED code
+  - **EXPECTED OUTCOME**: Test FAILS (this is correct - it proves the bug exists)
+  - Document counterexamples found to understand root cause:
+    - Detection sequence showing rapid switching (e.g., [Circle, Circle, Triangle, Circle, Square, ...])
+    - Confidence fluctuation pattern (e.g., [0.85, 0.72, 0.88, 0.65, ...])
+    - Immediate state change on single-frame noise
+  - Mark task complete when test is written, run, and failure is documented
+  - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8_
+
+- [ ] 2. Write preservation property tests (BEFORE implementing fix)
+  - **Property 2: Preservation** - Responsive Detection of Legitimate Changes
+  - **IMPORTANT**: Follow observation-first methodology
+  - Observe behavior on UNFIXED code for non-buggy inputs (legitimate object changes):
+    - Observe: Swapping from triangle to square takes 30-60 frames (1-2 seconds) on unfixed code
+    - Observe: CLAHE normalization works under dim/bright/mixed lighting on unfixed code
+    - Observe: Frame processing time is <33ms (30 FPS) on unfixed code
+    - Observe: Hold timer accumulates and awards points on unfixed code
+    - Observe: System returns "Unknown" when no valid object present on unfixed code
+  - Write property-based tests capturing observed behavior patterns from Preservation Requirements:
+    - Property: For all legitimate object swaps (triangle → square), new object detected within 30-60 frames
+    - Property: For all lighting conditions (dim, bright, mixed), CLAHE normalization enables detection
+    - Property: For all frames, processing time < 33ms (30 FPS maintained)
+    - Property: For all successful matches, hold timer accumulates and awards points
+    - Property: For all empty frames, system returns "Unknown" without crashing
+  - Property-based testing generates many test cases for stronger guarantees
+  - Run tests on UNFIXED code
+  - **EXPECTED OUTCOME**: Tests PASS (this confirms baseline behavior to preserve)
+  - Mark task complete when tests are written, run, and passing on unfixed code
+  - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8_
+
+- [-] 3. Fix for shape and color detection stability
+
+  - [x] 3.1 Implement stability improvements in ShapeDetector
+    - Increase history window size from 8 to 25 frames (0.83 seconds at 30 FPS)
+    - Increase majority vote threshold from 40% to 65% in `_majority_vote()`
+    - Add hysteresis mechanism:
+      - Add `self._current_stable_shape` to track confirmed detection
+      - Add `self._candidate_shape` and `self._candidate_count` for potential new detection
+      - Require 8 consecutive frames of new shape before switching (0.27 seconds)
+    - Implement confidence score smoothing:
+      - Add `self._confidence_ema` for exponential moving average
+      - Use alpha = 0.3 for EMA calculation: `ema = alpha * new_value + (1 - alpha) * ema`
+      - Return smoothed confidence instead of raw value
+    - Add temporal consistency weighting in `detect_shape()`:
+      - When evaluating multiple threshold strategies, add 0.15 bonus to results matching `self._current_stable_shape`
+      - This favors current state when strategies conflict
+    - _Bug_Condition: isBugCondition(input) where input.objectHeldSteady == true AND input.detectionResults.length >= 3 AND input.timeWindow <= 2.0 seconds AND hasDifferentDetections(input.detectionResults)_
+    - _Expected_Behavior: expectedBehavior(result) where result.stableFor >= 2.0 seconds AND result.flickerCount == 0 AND result.confidenceVariance < 0.10_
+    - _Preservation: Responsive detection of legitimate changes (1-2 seconds), CLAHE normalization, 30 FPS processing, scoring system, "Unknown" detection_
+    - _Requirements: 2.1, 2.3, 2.5, 2.6, 2.7, 2.8_
+
+  - [x] 3.2 Implement stability improvements in ColorDetector
+    - Increase history window size from 6 to 18 frames (0.6 seconds at 30 FPS)
+    - Increase majority vote threshold from 40% to 65% in `_majority_vote()`
+    - Add hysteresis mechanism:
+      - Add `self._current_stable_color` to track confirmed detection
+      - Add `self._candidate_color` and `self._candidate_count` for potential new detection
+      - Require 6 consecutive frames of new color before switching (0.2 seconds)
+    - Implement confidence score smoothing:
+      - Add `self._confidence_ema` for exponential moving average
+      - Use alpha = 0.3 for EMA calculation
+      - Return smoothed confidence instead of raw coverage-based value
+    - Add temporal consistency weighting in `detect_color()` (optional):
+      - Add small bonus (0.05 coverage boost) to current stable color's score
+      - Provides gentle bias toward current state without overriding clear color changes
+    - _Bug_Condition: isBugCondition(input) where input.objectHeldSteady == true AND input.detectionResults.length >= 3 AND input.timeWindow <= 2.0 seconds AND hasDifferentDetections(input.detectionResults)_
+    - _Expected_Behavior: expectedBehavior(result) where result.stableFor >= 2.0 seconds AND result.flickerCount == 0 AND result.confidenceVariance < 0.10_
+    - _Preservation: Responsive detection of legitimate changes (1-2 seconds), CLAHE normalization, 30 FPS processing, scoring system, "Unknown" detection_
+    - _Requirements: 2.2, 2.4, 2.5, 2.6, 2.7, 2.8_
+
+  - [ ] 3.3 Verify bug condition exploration test now passes
+    - **Property 1: Expected Behavior** - Stable Detection Under Steady Object
+    - **IMPORTANT**: Re-run the SAME test from task 1 - do NOT write a new test
+    - The test from task 1 encodes the expected behavior
+    - When this test passes, it confirms the expected behavior is satisfied
+    - Run bug condition exploration test from step 1
+    - **EXPECTED OUTCOME**: Test PASSES (confirms bug is fixed)
+    - Verify:
+      - Shape detection stable for 95%+ of frames after initial stabilization
+      - Color detection stable for 95%+ of frames after initial stabilization
+      - Confidence variance < 0.10 (smoothed progression)
+      - Single-frame noise filtered by hysteresis (no immediate switch)
+    - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5, 2.6, 2.7, 2.8_
+
+  - [ ] 3.4 Verify preservation tests still pass
+    - **Property 2: Preservation** - Responsive Detection of Legitimate Changes
+    - **IMPORTANT**: Re-run the SAME tests from task 2 - do NOT write new tests
+    - Run preservation property tests from step 2
+    - **EXPECTED OUTCOME**: Tests PASS (confirms no regressions)
+    - Verify:
+      - Object swap responsiveness: new object detected within 30-60 frames (1-2 seconds)
+      - CLAHE normalization: detection works under dim/bright/mixed lighting
+      - 30 FPS processing: frame processing time < 33ms
+      - Scoring system: hold timer accumulates and awards points
+      - Unknown detection: system returns "Unknown" when no valid object present
+    - Confirm all tests still pass after fix (no regressions)
+    - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8_
+
+- [ ] 4. Checkpoint - Ensure all tests pass
+  - Ensure all tests pass, ask the user if questions arise.
+  - Verify bug condition test passes (confirms fix works)
+  - Verify preservation tests pass (confirms no regressions)
+  - Verify unit tests pass (confirms implementation details correct)
+  - Document any edge cases or observations from testing

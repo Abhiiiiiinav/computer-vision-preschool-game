@@ -1,0 +1,16 @@
+{
+  "session_id": "52027b8b-0973-45bb-83d4-c06bc86ff620",
+  "child_id": "909be94e",
+  "module_name": "grab_sort",
+  "date": "2026-03-24T11:55:26.974376",
+  "duration_seconds": 1525.39,
+  "metrics": {
+    "objects_sorted": 0,
+    "correct": 0,
+    "wrong_bins": 0,
+    "accuracy": 0,
+    "avg_time": 0,
+    "rounds_completed": 1,
+    "mode": "hand_tracking"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "session_id": "04d301b3-b124-436e-aaf0-0832ee635dc2",
+  "child_id": "aanya_age6",
+  "module_name": "empathy_training",
+  "date": "2025-03-12T00:00:00",
+  "duration_seconds": 156.8,
+  "metrics": {
+    "score": 100,
+    "scenarios_completed": 10,
+    "correct": 10,
+    "accuracy": 100.0,
+    "duration_seconds": 156.8
+  }
+}

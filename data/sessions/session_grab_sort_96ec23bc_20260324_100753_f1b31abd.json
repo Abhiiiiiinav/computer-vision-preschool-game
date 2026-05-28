@@ -1,0 +1,10 @@
+{
+  "session_id": "f1b31abd-2b26-4d88-ae7c-6dc2331f1e01",
+  "child_id": "96ec23bc",
+  "module_name": "grab_sort",
+  "date": "2026-03-24T10:07:53.420300",
+  "duration_seconds": 0.05,
+  "metrics": {
+    "error": "type object 'Theme' has no attribute 'SECONDARY'"
+  }
+}

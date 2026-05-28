@@ -1,0 +1,314 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                    OPENCV CAMERA WINDOW - VISUAL GUIDE                        ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+┌─────────────────────────────────────────────────────────────────────────────┐
+│                          DUAL WINDOW SETUP                                  │
+└─────────────────────────────────────────────────────────────────────────────┘
+
+WHEN YOU LAUNCH GRAB & SORT (HAND TRACKING MODE):
+
+┌──────────────────────────────┐  ┌──────────────────────────────┐
+│  PYGAME GAME WINDOW          │  │  OPENCV CAMERA WINDOW        │
+│  (1024x768)                  │  │  (Camera Resolution)         │
+├──────────────────────────────┤  ├──────────────────────────────┤
+│                              │  │ Point to Move                │
+│  🎯 Grab & Sort              │  │ Distance: 85px               │
+│                              │  │ Threshold: 60px              │
+│  [Apple]  [Sky]  [Grass]    │  │                              │
+│                              │  │      [Your Hand]             │
+│                              │  │         ●  ← Index           │
+│  ⭕ ← Hand cursor            │  │        /|\                   │
+│                              │  │       / | \                  │
+│  [Red] [Blue] [Green]        │  │      ●  ●  ●                 │
+│                              │  │                              │
+│  Score: 8/9  Round: 3/10     │  │ Round 3/10                   │
+│                              │  │ Correct: 8/9                 │
+└──────────────────────────────┘  └──────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                        CAMERA WINDOW STATES                                   ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+STATE 1: NORMAL (Pointing)
+┌────────────────────────────────────────┐
+│ Point to Move                          │ ← Yellow text
+│ Distance: 85px                         │
+│ Threshold: 60px                        │
+│                                        │
+│         ⭕ ← Yellow circle             │
+│        /|\                             │
+│       / | \                            │
+│      ●  ●  ●                           │
+│                                        │
+│ Round 3/10                             │
+│ Correct: 8/9                           │
+└────────────────────────────────────────┘
+
+STATE 2: PINCHING (Grabbing)
+┌────────────────────────────────────────┐
+│ PINCHING - GRAB!                       │ ← Green text
+│ Distance: 45px                         │ ← Below threshold!
+│ Threshold: 60px                        │
+│                                        │
+│         🟢 ← Green circle              │
+│        /|\                             │
+│       / | \                            │
+│      ●  ●  ●                           │
+│                                        │
+│ Round 3/10                             │
+│ Correct: 8/9                           │
+└────────────────────────────────────────┘
+
+STATE 3: NO HAND DETECTED
+┌────────────────────────────────────────┐
+│ NO HAND DETECTED                       │ ← Red text
+│ Show your hand to camera               │
+│                                        │
+│                                        │
+│      [Empty camera view]               │
+│                                        │
+│                                        │
+│                                        │
+│                                        │
+│ Round 3/10                             │
+│ Correct: 8/9                           │
+└────────────────────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                          VISUAL INDICATORS                                    ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+CURSOR CIRCLE:
+  ⭕ Yellow (255, 200, 0)  = Normal pointing
+  🟢 Green (0, 255, 0)     = Pinching/grabbing
+
+STATUS TEXT:
+  "Point to Move"          = Normal state (yellow)
+  "PINCHING - GRAB!"       = Grabbing state (green)
+  "NO HAND DETECTED"       = No hand visible (red)
+
+DISTANCE INDICATOR:
+  Distance: 85px           = Fingers apart (normal)
+  Distance: 45px           = Fingers close (pinching)
+  Threshold: 60px          = Pinch activation point
+
+HAND LANDMARKS:
+  ● ● ● ● ●               = 21 hand keypoints
+  Connected by green lines
+  Tracked in real-time
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                        INFORMATION OVERLAY                                    ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+TOP-LEFT CORNER:
+┌─────────────────────────┐
+│ Point to Move           │ ← Gesture status
+│ Distance: 85px          │ ← Current finger distance
+│ Threshold: 60px         │ ← Pinch threshold
+└─────────────────────────┘
+
+BOTTOM-LEFT CORNER:
+┌─────────────────────────┐
+│ Round 3/10              │ ← Current round / total
+│ Correct: 8/9            │ ← Score (green text)
+└─────────────────────────┘
+
+CENTER:
+┌─────────────────────────┐
+│   [Live camera feed]    │
+│   [Hand with landmarks] │
+│   [Cursor indicator]    │
+└─────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                          GESTURE DETECTION                                    ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+PINCH DETECTION LOGIC:
+
+Distance > 60px:
+┌────────────────┐
+│ ●           ●  │ ← Fingers apart
+│  \         /   │
+│   \       /    │
+│    \     /     │
+│     \   /      │
+│      \ /       │
+│       ●        │
+└────────────────┘
+Status: "Point to Move"
+Action: Move cursor only
+
+Distance < 60px:
+┌────────────────┐
+│    ● ●         │ ← Fingers together
+│     ||         │
+│     ||         │
+│     ||         │
+│     ||         │
+│     ●          │
+└────────────────┘
+Status: "PINCHING - GRAB!"
+Action: Grab object
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                            CONTROLS                                           ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+PYGAME WINDOW:
+  • ESC key → Exit game
+  • Window close button → Exit game
+  • Mouse click → Focus window
+
+OPENCV WINDOW:
+  • ESC key → Exit game
+  • Window close button → Exit game
+  • Drag title bar → Reposition window
+  • Drag edges → Resize window
+
+BOTH WINDOWS:
+  • Synchronized exit (closing either exits both)
+  • Independent positioning
+  • Can be minimized separately
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                        RECOMMENDED LAYOUT                                     ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+OPTION 1: Side-by-Side (Recommended)
+┌────────────────┐ ┌────────────────┐
+│    Camera      │ │     Game       │
+│    Window      │ │    Window      │
+│                │ │                │
+│  [Hand view]   │ │  [Gameplay]    │
+│                │ │                │
+└────────────────┘ └────────────────┘
+
+OPTION 2: Stacked (For Recording)
+┌──────────────────────────┐
+│      Game Window         │
+│                          │
+│     [Gameplay]           │
+│                          │
+├──────────────────────────┤
+│    Camera Window         │
+│                          │
+│    [Hand view]           │
+└──────────────────────────┘
+
+OPTION 3: Overlapping (Space-Saving)
+┌──────────────────────────┐
+│      Game Window         │
+│  ┌──────────────┐        │
+│  │   Camera     │        │
+│  │   Window     │        │
+│  └──────────────┘        │
+│                          │
+└──────────────────────────┘
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                          TROUBLESHOOTING                                      ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+PROBLEM: Camera window not appearing
+SOLUTION:
+  • Check opencv-python is installed
+  • Verify camera permissions
+  • Look for errors in console
+
+PROBLEM: Window is blank/black
+SOLUTION:
+  • Check camera is not in use
+  • Try different camera index
+  • Verify camera permissions
+
+PROBLEM: Hand not detected
+SOLUTION:
+  • Improve lighting
+  • Keep hand in frame
+  • Move closer to camera
+  • Check "NO HAND DETECTED" message
+
+PROBLEM: Pinch not working
+SOLUTION:
+  • Watch distance value
+  • Bring fingers closer together
+  • Check threshold value
+  • Adjust PINCH_THRESHOLD in code
+
+PROBLEM: Text is hard to read
+SOLUTION:
+  • Resize window larger
+  • Adjust text size in code
+  • Improve lighting
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                            FEATURES                                           ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+✅ Real-time camera feed
+✅ Hand landmark visualization (21 points)
+✅ Cursor position indicator
+✅ Pinch gesture detection
+✅ Distance measurement display
+✅ Threshold indicator
+✅ Game state information
+✅ Score display
+✅ Round counter
+✅ Status text (color-coded)
+✅ Synchronized with game
+✅ ESC key support
+✅ Window close handling
+✅ Resizable window
+✅ Movable window
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                          QUICK REFERENCE                                      ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+COLOR CODES:
+  Yellow (255, 200, 0)  = Normal state
+  Green (0, 255, 0)     = Pinching/success
+  Red (0, 0, 255)       = Error/no hand
+  White (255, 255, 255) = Info text
+
+DISTANCE VALUES:
+  > 60px = Not pinching
+  < 60px = Pinching
+  Threshold = 60px (adjustable)
+
+WINDOW TITLES:
+  "Hand Tracking - Grab & Sort" = OpenCV window
+  "🎯 Grab & Sort (Hand Tracking)" = Pygame window
+
+KEYBOARD SHORTCUTS:
+  ESC = Exit (both windows)
+  No other shortcuts
+
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                              SUMMARY                                          ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+The OpenCV camera window provides:
+
+📹 Live camera feed with hand tracking
+👆 Visual cursor indicator
+🤏 Pinch gesture detection
+📊 Real-time distance measurement
+🎮 Game state information
+✅ Clear status indicators
+🎨 Color-coded feedback
+🔄 Synchronized with game
+
+BENEFITS:
+  • See exactly what camera sees
+  • Understand gesture recognition
+  • Debug hand tracking issues
+  • Learn proper hand positioning
+  • Monitor game progress
+  • Educational value
+
+READY TO USE! 🚀
+
